@@ -1,0 +1,505 @@
+.pickingContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+
+.workflowRail {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  padding: 4px;
+  border: 1px solid #dfe9e1;
+  border-radius: 12px;
+  background: #eef5ef;
+}
+
+.workflowStep {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  color: #718177;
+  font-size: 11px;
+}
+
+.workflowStep span {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 1px solid #cbdccf;
+  border-radius: 50%;
+  background: #fff;
+  color: #6a7b70;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.workflowStep strong { font-weight: 650; }
+.workflowActive { background: #fff; color: #285c45; box-shadow: 0 1px 4px #285c4514; }
+.workflowActive span { border-color: #6e9d7e; background: #285c45; color: #fff; }
+
+.controlsIntro {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.controlsIntro h2 { margin: 3px 0 5px; color: #24392b; font-size: 18px; letter-spacing: -0.02em; }
+.controlsIntro p { max-width: 620px; margin: 0; color: #708077; font-size: 12px; line-height: 1.5; }
+.eyebrow { color: #5c8a69; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.scopePill { padding: 8px 10px; border: 1px solid #d4e5d8; border-radius: 999px; background: #f7fbf7; color: #52715b; font-size: 11px; white-space: nowrap; }
+
+.summaryGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid #e5ede7;
+}
+
+.summaryGrid div { display: flex; flex-direction: column; gap: 3px; padding: 10px 12px; border: 1px solid #e2ebe4; border-radius: 8px; background: #fbfdfb; }
+.summaryGrid span { color: #77867b; font-size: 10px; font-weight: 650; text-transform: uppercase; letter-spacing: .06em; }
+.summaryGrid strong { color: #285c45; font-size: 20px; line-height: 1.1; }
+.summaryGrid small { color: #8a968e; font-size: 10px; }
+
+.controlsCard {
+  background: #ffffff;
+  border: 1px solid #e4e4e7;
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 4px 16px #315d4208;
+}
+
+.dropdownsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  align-items: flex-end;
+}
+
+.dropdownGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex: 1;
+  min-width: 200px;
+}
+
+.dropdownLabel {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #5e7064;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.dropdownSelect {
+  height: 40px;
+  padding: 0 0.85rem;
+  border: 1px solid #d8e4da;
+  border-radius: 7px;
+  background-color: #ffffff;
+  font-size: 0.9rem;
+  color: #2e4435;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+  width: 100%;
+}
+
+.dropdownSelect:focus {
+  outline: none;
+  border-color: #6f9e7c;
+  box-shadow: 0 0 0 3px #dcecdf;
+}
+
+.summaryLine {
+  margin-top: 0.85rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #e4e4e7;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #000000;
+}
+
+.summaryBadge {
+  background: #f4f4f5;
+  color: #000000;
+  padding: 0.3rem 0.7rem;
+  border-radius: 4px;
+  border: 1px solid #d4d4d8;
+  display: inline-block;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+
+/* Pick List Header Block */
+.listHeadingBlock {
+  background: #ffffff;
+  border: 1px solid #dfe9e1;
+  border-bottom: 2px solid #6f9e7c;
+  border-radius: 12px 12px 0 0;
+  padding: 1.25rem;
+}
+
+.listMainHeading {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #24392b;
+  margin: 0 0 0.25rem 0;
+  letter-spacing: 0.02em;
+}
+
+.listDateLine {
+  font-size: 0.88rem;
+  color: #52525b;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Pick List Table */
+.tableContainer {
+  background: #ffffff;
+  border: 1px solid #dfe9e1;
+  border-top: none;
+  border-radius: 0 0 12px 12px;
+  overflow: hidden;
+}
+
+.tableWrap {
+  max-height: 540px;
+  overflow-y: auto;
+  position: relative;
+}
+
+.pickTable {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.88rem;
+}
+
+.pickTable th {
+  position: sticky;
+  top: 0;
+  background: #285c45;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.75rem 1rem;
+  border-bottom: 2px solid #285c45;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.pickTable td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e4e4e7;
+  color: #304538;
+  vertical-align: top;
+}
+
+.pickTable tbody tr:hover {
+  background-color: #f5faf6;
+}
+
+.shortRow {
+  background-color: #f4f4f5 !important;
+}
+
+.failedRow {
+  background-color: #f4f4f5 !important;
+}
+
+.itemNumber {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-weight: 600;
+  color: #000000;
+  font-size: 0.85rem;
+}
+
+.cellStack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+/* User required font specifications: */
+/* Product name and customer name: 14 px bold */
+.productTitle,
+.customerTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: #2d4434;
+  line-height: 1.3;
+}
+
+/* Order ID and Specification: 12 px regular */
+.orderRef,
+.specLine {
+  font-size: 12px;
+  font-weight: 400;
+  color: #52525b;
+  line-height: 1.35;
+}
+
+.locationZone {
+  font-size: 13px;
+  font-weight: 700;
+  color: #285c45;
+}
+
+.locationCoords {
+  font-size: 12px;
+  font-weight: 400;
+  color: #52525b;
+}
+
+.failedAlert {
+  color: #000000;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: block;
+  margin-top: 0.25rem;
+  padding: 0.2rem 0.4rem;
+  background: #e4e4e7;
+  border-radius: 3px;
+}
+
+/* Tappable Qty: large bold */
+.qtyTappable {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  background: #ffffff;
+  border: 1px solid #d4d4d8;
+  padding: 0.25rem 0.65rem;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #000000;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.qtyTappable:hover {
+  background: #f4f4f5;
+  border-color: #000000;
+}
+
+.inlineEditBox {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.qtyInput {
+  width: 60px;
+  height: 32px;
+  padding: 0 0.4rem;
+  border: 1px solid #000000;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+}
+
+.reasonInput {
+  height: 32px;
+  padding: 0 0.6rem;
+  border: 1px solid #71717a;
+  background-color: #ffffff;
+  border-radius: 4px;
+  font-size: 0.82rem;
+  color: #000000;
+  min-width: 170px;
+}
+
+.reasonInput:focus {
+  outline: none;
+  border-color: #000000;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+}
+
+.btnResetQty {
+  background: none;
+  border: none;
+  color: #52525b;
+  font-size: 0.78rem;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0.1rem 0.25rem;
+}
+
+.btnResetQty:hover {
+  color: #000000;
+}
+
+/* Bottom Bar */
+.bottomBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  background: #ffffff;
+  border: 1px solid #e4e4e7;
+  border-radius: 6px;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.statusMessage {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #000000;
+}
+
+.bottomButtons {
+  display: flex;
+  gap: 0.75rem;
+  margin-left: auto;
+}
+
+/* Exactly Two Buttons: [Download PDF] and [Mark all picked] */
+.btnPdf {
+  height: 40px;
+  padding: 0 1.25rem;
+  background: #ffffff;
+  border: 1px solid #000000;
+  color: #000000;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.15s ease;
+}
+
+.btnPdf:hover:not(:disabled) {
+  background: #f4f4f5;
+}
+
+.btnPickAll {
+  height: 40px;
+  padding: 0 1.5rem;
+  background: #000000;
+  border: 1px solid #000000;
+  color: #ffffff;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.15s ease;
+}
+
+.btnPickAll:hover:not(:disabled) {
+  background: #27272a;
+}
+
+.btnPrint {
+  height: 40px;
+  padding: 0 1.15rem;
+  background: #f0f7f1;
+  border: 1px solid #7da68a;
+  color: #285c45;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 650;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btnPrint:hover:not(:disabled) { background: #e3f0e6; }
+
+.btnPickAll:disabled,
+.btnPdf:disabled,
+.btnPrint:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media print {
+  .controlsCard,
+  .bottomBar {
+    display: none;
+  }
+
+  .listHeadingBlock {
+    border: 0;
+    padding: 0 0 12px;
+  }
+
+  .tableContainer,
+  .tableWrap {
+    max-height: none;
+    overflow: visible;
+    border: 0;
+  }
+
+  .pickTable th {
+    position: static;
+  }
+}
+
+@media (max-width: 760px) {
+  .workflowRail { grid-template-columns: repeat(2, 1fr); }
+  .controlsIntro { flex-direction: column; }
+  .scopePill { align-self: flex-start; }
+  .summaryGrid { grid-template-columns: 1fr; }
+  .bottomButtons { width: 100%; margin-left: 0; flex-wrap: wrap; }
+  .btnPdf, .btnPrint, .btnPickAll { flex: 1 1 145px; justify-content: center; }
+}
+
+.emptyStateCard {
+  background: #ffffff;
+  border: 1px dashed #d4d4d8;
+  border-radius: 6px;
+  padding: 2.5rem 1rem;
+  text-align: center;
+  color: #52525b;
+  font-size: 0.95rem;
+}
+
+/* Dataspan blue palette for the live Picking and Packing pick-list component. */
+.workflowRail { border-color: #d8e7ef; background: #f0f8fb; }
+.workflowStep span { border-color: #cfe2ef; color: #6b8799; }
+.workflowActive { color: #1d6d91; }
+.workflowActive span { border-color: #2ca8d6; background: #2ca8d6; color: #fff; }
+.controlsIntro h2, .listMainHeading { color: #244d69; }
+.eyebrow { color: #267da2; }
+.scopePill { border-color: #d8e7ef; background: #f7fbfd; color: #587891; }
+.summaryGrid { border-top-color: #e1edf2; }
+.summaryGrid div { border-color: #d8e7ef; background: #f7fbfd; }
+.summaryGrid strong { color: #1d6d91; }
+.controlsCard { border-color: #d8e7ef; box-shadow: 0 4px 16px rgba(29, 109, 145, .05); }
+.controlsCard :is(input, select, textarea):focus-visible { border-color: #2ca8d6; outline-color: #2ca8d6; box-shadow: 0 0 0 3px rgba(44, 168, 214, .14); }
+.listHeadingBlock { border-color: #d8e7ef; border-bottom-color: #2ca8d6; }
+.pickTable th { background: #2ca8d6; border-bottom-color: #1d6d91; }
+.pickTable tbody tr:hover { background-color: #f0f8fb; }
+.btnPrint { border-color: #cfe2ef; color: #1d6d91; background: #f0f8fb; }
+.btnPrint:hover:not(:disabled) { background: #e1f3f9; }
+.summaryLine { border-top-color: #d8e7ef; color: #345a70; }
+.summaryBadge { border-color: #d8e7ef; background: #f0f8fb; color: #345a70; }
+.btnPdf { border-color: #cfe2ef; color: #1d6d91; }
+.btnPdf:hover:not(:disabled) { background: #f0f8fb; }
+.btnPickAll { border-color: #2ca8d6; background: #2ca8d6; color: #fff; }
+.btnPickAll:hover:not(:disabled) { background: #1d6d91; }

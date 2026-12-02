@@ -1,0 +1,12 @@
+import { deepEqual } from "./simulation-common";
+import type { SimulationModule, SimulationSnapshot, WarehouseScope } from "./simulation-types";
+export type RunnerState<I, R> = { draft: I; snapshot: SimulationSnapshot<I, R> | null; compareOpen: boolean; undoStack: I[]; redoStack: I[] };
+export const createRunnerState = <I, R>(draft: I): RunnerState<I, R> => ({ draft, snapshot: null, compareOpen: false, undoStack: [], redoStack: [] });
+export const isRunnerDirty = <I, R>(state: RunnerState<I, R>) => !!state.snapshot && !deepEqual(state.draft, state.snapshot.inputs);
+export function editRunner<I, R>(state: RunnerState<I, R>, draft: I, history = false): RunnerState<I, R> { const next = { ...state, draft, undoStack: history ? [...state.undoStack, state.draft] : state.undoStack, redoStack: history ? [] : state.redoStack }; return { ...next, compareOpen: isRunnerDirty(next) ? false : next.compareOpen }; }
+export function runRunner<I, R>(state: RunnerState<I, R>, validate: (input: I) => string[], calculate: (input: I) => R, ranAt = new Date().toISOString()) { const errors = validate(state.draft); if (errors.length) return { state, errors }; return { state: { ...state, snapshot: { inputs: structuredClone(state.draft), result: calculate(state.draft), ranAt }, compareOpen: false }, errors: [] as string[] }; }
+export const resetRunner = <I, R>(_state: RunnerState<I, R>, initial: I): RunnerState<I, R> => createRunnerState(structuredClone(initial));
+export function undoRunner<I, R>(state: RunnerState<I, R>): RunnerState<I, R> { if (!state.undoStack.length) return state; return { ...state, draft: state.undoStack.at(-1)!, undoStack: state.undoStack.slice(0, -1), redoStack: [...state.redoStack, state.draft], compareOpen: false }; }
+export function redoRunner<I, R>(state: RunnerState<I, R>): RunnerState<I, R> { if (!state.redoStack.length) return state; return { ...state, draft: state.redoStack.at(-1)!, undoStack: [...state.undoStack, state.draft], redoStack: state.redoStack.slice(0, -1), compareOpen: false }; }
+export type SimulatorStates<I, R> = Record<SimulationModule, RunnerState<I, R>>;
+export function changeWarehouse<I extends { warehouse: WarehouseScope }, R>(states: SimulatorStates<I, R>, warehouse: WarehouseScope): SimulatorStates<I, R> { return Object.fromEntries(Object.entries(states).map(([key, state]) => [key, editRunner(state as RunnerState<I, R>, { ...state.draft, warehouse })])) as SimulatorStates<I, R>; }

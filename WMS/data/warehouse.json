@@ -1,0 +1,3861 @@
+{
+  "products": [
+    {
+      "id": "PRD-001",
+      "name": "Wireless Headphones",
+      "category": "Electronics",
+      "barcode": "89011001",
+      "minimum": 30,
+      "price": 2499,
+      "promotion": "",
+      "unit": "piece",
+      "productType": "Serialized",
+      "expiryTracking": false,
+      "serialTracking": true
+    },
+    {
+      "id": "PRD-002",
+      "name": "Ceramic Pour-Over Set",
+      "category": "Home & Living",
+      "barcode": "89011002",
+      "minimum": 24,
+      "price": 1299,
+      "promotion": "",
+      "unit": "set",
+      "productType": "Non-perishable",
+      "expiryTracking": false,
+      "serialTracking": false
+    },
+    {
+      "id": "PRD-003",
+      "name": "Everyday Backpack",
+      "category": "Accessories",
+      "barcode": "89011003",
+      "minimum": 24,
+      "price": 1799,
+      "promotion": "",
+      "unit": "piece",
+      "productType": "Non-perishable",
+      "expiryTracking": false,
+      "serialTracking": false
+    },
+    {
+      "id": "PRD-004",
+      "name": "Linen Throw Blanket",
+      "category": "Home & Living",
+      "barcode": "89011004",
+      "minimum": 20,
+      "price": 999,
+      "promotion": "",
+      "unit": "piece",
+      "productType": "Non-perishable",
+      "expiryTracking": false,
+      "serialTracking": false
+    },
+    {
+      "id": "PRD-005",
+      "name": "Masala Spice Box",
+      "category": "Kitchen",
+      "barcode": "89011005",
+      "minimum": 30,
+      "price": 699,
+      "promotion": "",
+      "unit": "box",
+      "productType": "Perishable",
+      "expiryTracking": true,
+      "serialTracking": false
+    },
+    {
+      "id": "PRD-006",
+      "name": "Handloom Cotton Bedsheet",
+      "category": "Home & Living",
+      "barcode": "89011006",
+      "minimum": 20,
+      "price": 1499,
+      "promotion": "",
+      "unit": "piece",
+      "productType": "Non-perishable",
+      "expiryTracking": false,
+      "serialTracking": false
+    },
+    {
+      "id": "PRD-007",
+      "name": "Stainless Steel Bottle",
+      "category": "Outdoors",
+      "barcode": "89011007",
+      "minimum": 36,
+      "price": 599,
+      "promotion": "",
+      "unit": "piece",
+      "productType": "Non-perishable",
+      "expiryTracking": false,
+      "serialTracking": false
+    },
+    {
+      "id": "PRD-008",
+      "name": "Yoga Mat",
+      "category": "Fitness",
+      "barcode": "89011008",
+      "minimum": 30,
+      "price": 899,
+      "promotion": "",
+      "unit": "piece",
+      "productType": "Non-perishable",
+      "expiryTracking": false,
+      "serialTracking": false
+    },
+    {
+      "id": "PRD-009",
+      "name": "Terracotta Planter",
+      "category": "Garden",
+      "barcode": "89011009",
+      "minimum": 18,
+      "price": 449,
+      "promotion": "",
+      "unit": "piece",
+      "productType": "Non-perishable",
+      "expiryTracking": false,
+      "serialTracking": false
+    },
+    {
+      "id": "PRD-010",
+      "name": "Foldable Raincoat",
+      "category": "Travel",
+      "barcode": "89011010",
+      "minimum": 24,
+      "price": 799,
+      "promotion": "",
+      "unit": "piece",
+      "productType": "Non-perishable",
+      "expiryTracking": false,
+      "serialTracking": false
+    }
+  ],
+  "warehouses": [
+    {
+      "id": "PRIYANT1",
+      "name": "Mumbai Central Fulfilment Hub"
+    },
+    {
+      "id": "PRIYANT2",
+      "name": "Delhi NCR Fulfilment Hub"
+    },
+    {
+      "id": "PRIYANT3",
+      "name": "Bengaluru South Fulfilment Hub"
+    },
+    {
+      "id": "PRIYANT4",
+      "name": "Chennai Regional Fulfilment Hub"
+    },
+    {
+      "id": "PRIYANT5",
+      "name": "Kolkata East Fulfilment Hub"
+    }
+  ],
+  "locations": [
+    {
+      "id": "P1-MUM-01",
+      "name": "Mumbai · Reserve storage · Zone A / R02",
+      "warehouse": "PRIYANT1",
+      "capacity": 120,
+      "kind": "Storage",
+      "zone": "A",
+      "rack": "R02",
+      "row": 3,
+      "column": 4,
+      "shelf": 2,
+      "assignedProduct": "PRD-001"
+    },
+    {
+      "id": "P1-MUM-02",
+      "name": "Mumbai · Pick face · Zone A / R01",
+      "warehouse": "PRIYANT1",
+      "capacity": 150,
+      "kind": "Pick face",
+      "zone": "A",
+      "rack": "R01",
+      "row": 1,
+      "column": 2,
+      "shelf": 3,
+      "assignedProduct": "PRD-002"
+    },
+    {
+      "id": "P1-THN-03",
+      "name": "Mumbai · Reserve storage · Zone C / R04",
+      "warehouse": "PRIYANT1",
+      "capacity": 90,
+      "kind": "Storage",
+      "zone": "C",
+      "rack": "R04",
+      "row": 5,
+      "column": 1,
+      "shelf": 1,
+      "blocked": false
+    },
+    {
+      "id": "P1-PUN-04",
+      "name": "Mumbai · Reserve storage · Zone B / B 01",
+      "warehouse": "PRIYANT1",
+      "capacity": 200,
+      "kind": "Storage",
+      "zone": "B",
+      "rack": "B 01",
+      "row": 2,
+      "column": 5,
+      "shelf": 4,
+      "assignedProduct": "PRD-001",
+      "section": "R03-01"
+    },
+    {
+      "id": "P2-DEL-01",
+      "name": "Delhi NCR · Reserve storage · Zone Delhi / R03",
+      "warehouse": "PRIYANT2",
+      "capacity": 180,
+      "kind": "Storage",
+      "zone": "Delhi",
+      "rack": "R03",
+      "row": 4,
+      "column": 2,
+      "shelf": 1,
+      "assignedProduct": "PRD-003"
+    },
+    {
+      "id": "P2-NCR-02",
+      "name": "Delhi NCR · Pick face · Zone Gurgaon / R01",
+      "warehouse": "PRIYANT2",
+      "capacity": 130,
+      "kind": "Pick face",
+      "zone": "Gurgaon",
+      "rack": "R01",
+      "row": 2,
+      "column": 6,
+      "shelf": 3,
+      "assignedProduct": "PRD-004"
+    },
+    {
+      "id": "P2-NOI-03",
+      "name": "Delhi NCR · Reserve storage · Zone Noida / R05",
+      "warehouse": "PRIYANT2",
+      "capacity": 110,
+      "kind": "Storage",
+      "zone": "Noida",
+      "rack": "R05",
+      "row": 1,
+      "column": 3,
+      "shelf": 2
+    },
+    {
+      "id": "P2-DEL-04",
+      "name": "Delhi NCR · Reserve storage · Zone Delhi / R02",
+      "warehouse": "PRIYANT2",
+      "capacity": 160,
+      "kind": "Storage",
+      "zone": "Delhi",
+      "rack": "R02",
+      "row": 5,
+      "column": 4,
+      "shelf": 1
+    },
+    {
+      "id": "P3-BLR-01",
+      "name": "Bengaluru · Reserve storage · Zone Bengaluru / R02",
+      "warehouse": "PRIYANT3",
+      "capacity": 140,
+      "kind": "Storage",
+      "zone": "Bengaluru",
+      "rack": "R02",
+      "row": 1,
+      "column": 5,
+      "shelf": 2,
+      "assignedProduct": "PRD-005"
+    },
+    {
+      "id": "P3-ELE-02",
+      "name": "Bengaluru · Pick face · Zone Electronic City / R04",
+      "warehouse": "PRIYANT3",
+      "capacity": 100,
+      "kind": "Pick face",
+      "zone": "Electronic City",
+      "rack": "R04",
+      "row": 3,
+      "column": 2,
+      "shelf": 4,
+      "assignedProduct": "PRD-006"
+    },
+    {
+      "id": "P3-WHT-03",
+      "name": "Bengaluru · Reserve storage · Zone Whitefield / R01",
+      "warehouse": "PRIYANT3",
+      "capacity": 220,
+      "kind": "Storage",
+      "zone": "Whitefield",
+      "rack": "R01",
+      "row": 4,
+      "column": 7,
+      "shelf": 3
+    },
+    {
+      "id": "P3-BLR-04",
+      "name": "Bengaluru · Reserve storage · Zone Bengaluru / R03",
+      "warehouse": "PRIYANT3",
+      "capacity": 100,
+      "kind": "Storage",
+      "zone": "Bengaluru",
+      "rack": "R03",
+      "row": 2,
+      "column": 1,
+      "shelf": 1
+    },
+    {
+      "id": "P4-CHE-01",
+      "name": "Chennai · Reserve storage · Zone Chennai / R01",
+      "warehouse": "PRIYANT4",
+      "capacity": 150,
+      "kind": "Storage",
+      "zone": "Chennai",
+      "rack": "R01",
+      "row": 4,
+      "column": 3,
+      "shelf": 1,
+      "assignedProduct": "PRD-007"
+    },
+    {
+      "id": "P4-GUI-02",
+      "name": "Chennai · Pick face · Zone Guindy / R05",
+      "warehouse": "PRIYANT4",
+      "capacity": 130,
+      "kind": "Pick face",
+      "zone": "Guindy",
+      "rack": "R05",
+      "row": 2,
+      "column": 5,
+      "shelf": 1,
+      "assignedProduct": "PRD-008"
+    },
+    {
+      "id": "P4-TAM-03",
+      "name": "Chennai · Reserve storage · Zone Tambaram / R02",
+      "warehouse": "PRIYANT4",
+      "capacity": 200,
+      "kind": "Storage",
+      "zone": "Tambaram",
+      "rack": "R02",
+      "row": 5,
+      "column": 2,
+      "shelf": 1
+    },
+    {
+      "id": "P4-CHE-04",
+      "name": "Chennai · Reserve storage · Zone Chennai / R04",
+      "warehouse": "PRIYANT4",
+      "capacity": 90,
+      "kind": "Storage",
+      "zone": "Chennai",
+      "rack": "R04",
+      "row": 1,
+      "column": 6,
+      "shelf": 3
+    },
+    {
+      "id": "P5-KOL-01",
+      "name": "Kolkata · Reserve storage · Zone Kolkata / R03",
+      "warehouse": "PRIYANT5",
+      "capacity": 125,
+      "kind": "Storage",
+      "zone": "Kolkata",
+      "rack": "R03",
+      "row": 3,
+      "column": 4,
+      "shelf": 2,
+      "assignedProduct": "PRD-009"
+    },
+    {
+      "id": "P5-SAL-02",
+      "name": "Kolkata · Pick face · Zone Salt Lake / R01",
+      "warehouse": "PRIYANT5",
+      "capacity": 160,
+      "kind": "Pick face",
+      "zone": "Salt Lake",
+      "rack": "R01",
+      "row": 2,
+      "column": 2,
+      "shelf": 1,
+      "assignedProduct": "PRD-010"
+    },
+    {
+      "id": "P5-HOW-03",
+      "name": "Kolkata · Reserve storage · Zone Howrah / R04",
+      "warehouse": "PRIYANT5",
+      "capacity": 100,
+      "kind": "Storage",
+      "zone": "Howrah",
+      "rack": "R04",
+      "row": 5,
+      "column": 5,
+      "shelf": 4,
+      "blocked": true
+    },
+    {
+      "id": "P5-KOL-04",
+      "name": "Kolkata · Reserve storage · Zone Kolkata / R02",
+      "warehouse": "PRIYANT5",
+      "capacity": 180,
+      "kind": "Storage",
+      "zone": "Kolkata",
+      "rack": "R02",
+      "row": 1,
+      "column": 1,
+      "shelf": 3,
+      "assignedProduct": "PRD-010"
+    },
+    {
+      "id": "143",
+      "name": "Mumbai · Reserve storage · Zone D / a1",
+      "warehouse": "PRIYANT1",
+      "capacity": 120,
+      "kind": "Storage",
+      "zone": "D",
+      "rack": "a1",
+      "row": 1,
+      "column": 1,
+      "shelf": 1,
+      "blocked": false
+    },
+    {
+      "id": "PRIYANT4/Chennai/R01/R1C1",
+      "name": "Chennai · Reserve storage · Zone Chennai / R01",
+      "warehouse": "PRIYANT4",
+      "zone": "Chennai",
+      "rack": "R01",
+      "row": 1,
+      "column": 1,
+      "capacity": 150,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Chennai/R01/R1C2",
+      "name": "Chennai · Reserve storage · Zone Chennai / R01",
+      "warehouse": "PRIYANT4",
+      "zone": "Chennai",
+      "rack": "R01",
+      "row": 1,
+      "column": 2,
+      "capacity": 150,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Chennai/R01/R1C3",
+      "name": "Chennai · Reserve storage · Zone Chennai / R01",
+      "warehouse": "PRIYANT4",
+      "zone": "Chennai",
+      "rack": "R01",
+      "row": 1,
+      "column": 3,
+      "capacity": 150,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Chennai/R01/R2C1",
+      "name": "Chennai · Reserve storage · Zone Chennai / R01",
+      "warehouse": "PRIYANT4",
+      "zone": "Chennai",
+      "rack": "R01",
+      "row": 2,
+      "column": 1,
+      "capacity": 150,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Chennai/R01/R2C2",
+      "name": "Chennai · Reserve storage · Zone Chennai / R01",
+      "warehouse": "PRIYANT4",
+      "zone": "Chennai",
+      "rack": "R01",
+      "row": 2,
+      "column": 2,
+      "capacity": 150,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Chennai/R01/R2C3",
+      "name": "Chennai · Reserve storage · Zone Chennai / R01",
+      "warehouse": "PRIYANT4",
+      "zone": "Chennai",
+      "rack": "R01",
+      "row": 2,
+      "column": 3,
+      "capacity": 150,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Chennai/R01/R3C1",
+      "name": "Chennai · Reserve storage · Zone Chennai / R01",
+      "warehouse": "PRIYANT4",
+      "zone": "Chennai",
+      "rack": "R01",
+      "row": 3,
+      "column": 1,
+      "capacity": 150,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Chennai/R01/R3C2",
+      "name": "Chennai · Reserve storage · Zone Chennai / R01",
+      "warehouse": "PRIYANT4",
+      "zone": "Chennai",
+      "rack": "R01",
+      "row": 3,
+      "column": 2,
+      "capacity": 150,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Chennai/R01/R3C3",
+      "name": "Chennai · Reserve storage · Zone Chennai / R01",
+      "warehouse": "PRIYANT4",
+      "zone": "Chennai",
+      "rack": "R01",
+      "row": 3,
+      "column": 3,
+      "capacity": 150,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Chennai/R01/R4C1",
+      "name": "Chennai · Reserve storage · Zone Chennai / R01",
+      "warehouse": "PRIYANT4",
+      "zone": "Chennai",
+      "rack": "R01",
+      "row": 4,
+      "column": 1,
+      "capacity": 150,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Chennai/R01/R4C2",
+      "name": "Chennai · Reserve storage · Zone Chennai / R01",
+      "warehouse": "PRIYANT4",
+      "zone": "Chennai",
+      "rack": "R01",
+      "row": 4,
+      "column": 2,
+      "capacity": 150,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Guindy/R05/R1C1",
+      "name": "Chennai · Reserve storage · Zone Guindy / R05",
+      "warehouse": "PRIYANT4",
+      "zone": "Guindy",
+      "rack": "R05",
+      "row": 1,
+      "column": 1,
+      "capacity": 130,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Guindy/R05/R1C2",
+      "name": "Chennai · Reserve storage · Zone Guindy / R05",
+      "warehouse": "PRIYANT4",
+      "zone": "Guindy",
+      "rack": "R05",
+      "row": 1,
+      "column": 2,
+      "capacity": 130,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Guindy/R05/R1C3",
+      "name": "Chennai · Reserve storage · Zone Guindy / R05",
+      "warehouse": "PRIYANT4",
+      "zone": "Guindy",
+      "rack": "R05",
+      "row": 1,
+      "column": 3,
+      "capacity": 130,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Guindy/R05/R1C4",
+      "name": "Chennai · Reserve storage · Zone Guindy / R05",
+      "warehouse": "PRIYANT4",
+      "zone": "Guindy",
+      "rack": "R05",
+      "row": 1,
+      "column": 4,
+      "capacity": 130,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Guindy/R05/R1C5",
+      "name": "Chennai · Reserve storage · Zone Guindy / R05",
+      "warehouse": "PRIYANT4",
+      "zone": "Guindy",
+      "rack": "R05",
+      "row": 1,
+      "column": 5,
+      "capacity": 130,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Guindy/R05/R2C1",
+      "name": "Chennai · Reserve storage · Zone Guindy / R05",
+      "warehouse": "PRIYANT4",
+      "zone": "Guindy",
+      "rack": "R05",
+      "row": 2,
+      "column": 1,
+      "capacity": 130,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Guindy/R05/R2C2",
+      "name": "Chennai · Reserve storage · Zone Guindy / R05",
+      "warehouse": "PRIYANT4",
+      "zone": "Guindy",
+      "rack": "R05",
+      "row": 2,
+      "column": 2,
+      "capacity": 130,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Guindy/R05/R2C3",
+      "name": "Chennai · Reserve storage · Zone Guindy / R05",
+      "warehouse": "PRIYANT4",
+      "zone": "Guindy",
+      "rack": "R05",
+      "row": 2,
+      "column": 3,
+      "capacity": 130,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Guindy/R05/R2C4",
+      "name": "Chennai · Reserve storage · Zone Guindy / R05",
+      "warehouse": "PRIYANT4",
+      "zone": "Guindy",
+      "rack": "R05",
+      "row": 2,
+      "column": 4,
+      "capacity": 130,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Tambaram/R02/R1C1",
+      "name": "Chennai · Reserve storage · Zone Tambaram / R02",
+      "warehouse": "PRIYANT4",
+      "zone": "Tambaram",
+      "rack": "R02",
+      "row": 1,
+      "column": 1,
+      "capacity": 200,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Tambaram/R02/R1C2",
+      "name": "Chennai · Reserve storage · Zone Tambaram / R02",
+      "warehouse": "PRIYANT4",
+      "zone": "Tambaram",
+      "rack": "R02",
+      "row": 1,
+      "column": 2,
+      "capacity": 200,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Tambaram/R02/R2C1",
+      "name": "Chennai · Reserve storage · Zone Tambaram / R02",
+      "warehouse": "PRIYANT4",
+      "zone": "Tambaram",
+      "rack": "R02",
+      "row": 2,
+      "column": 1,
+      "capacity": 200,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Tambaram/R02/R2C2",
+      "name": "Chennai · Reserve storage · Zone Tambaram / R02",
+      "warehouse": "PRIYANT4",
+      "zone": "Tambaram",
+      "rack": "R02",
+      "row": 2,
+      "column": 2,
+      "capacity": 200,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Tambaram/R02/R3C1",
+      "name": "Chennai · Reserve storage · Zone Tambaram / R02",
+      "warehouse": "PRIYANT4",
+      "zone": "Tambaram",
+      "rack": "R02",
+      "row": 3,
+      "column": 1,
+      "capacity": 200,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Tambaram/R02/R3C2",
+      "name": "Chennai · Reserve storage · Zone Tambaram / R02",
+      "warehouse": "PRIYANT4",
+      "zone": "Tambaram",
+      "rack": "R02",
+      "row": 3,
+      "column": 2,
+      "capacity": 200,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Tambaram/R02/R4C1",
+      "name": "Chennai · Reserve storage · Zone Tambaram / R02",
+      "warehouse": "PRIYANT4",
+      "zone": "Tambaram",
+      "rack": "R02",
+      "row": 4,
+      "column": 1,
+      "capacity": 200,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Tambaram/R02/R4C2",
+      "name": "Chennai · Reserve storage · Zone Tambaram / R02",
+      "warehouse": "PRIYANT4",
+      "zone": "Tambaram",
+      "rack": "R02",
+      "row": 4,
+      "column": 2,
+      "capacity": 200,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT4/Tambaram/R02/R5C1",
+      "name": "Chennai · Reserve storage · Zone Tambaram / R02",
+      "warehouse": "PRIYANT4",
+      "zone": "Tambaram",
+      "rack": "R02",
+      "row": 5,
+      "column": 1,
+      "capacity": 200,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT1/A/R2/R1C1",
+      "name": "Mumbai · Reserve storage · Zone A / R 03",
+      "warehouse": "PRIYANT1",
+      "zone": "A",
+      "rack": "R 03",
+      "row": 1,
+      "column": 1,
+      "capacity": 100,
+      "kind": "Storage",
+      "section": "R2-01",
+      "assignedProduct": "PRD-002"
+    },
+    {
+      "id": "PRIYANT1/A/R2/R1C2",
+      "name": "Mumbai · Reserve storage · Zone A / R 03",
+      "warehouse": "PRIYANT1",
+      "zone": "A",
+      "rack": "R 03",
+      "row": 1,
+      "column": 2,
+      "capacity": 100,
+      "kind": "Storage",
+      "section": "R2-01"
+    },
+    {
+      "id": "PRIYANT1/B/B%2001/R03-01/R1C1",
+      "name": "Mumbai · Reserve storage · Zone B / B 01",
+      "warehouse": "PRIYANT1",
+      "zone": "B",
+      "rack": "B 01",
+      "section": "R03-01",
+      "row": 1,
+      "column": 1,
+      "capacity": 200,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT1/B/B%2001/R03-01/R2C1",
+      "name": "Mumbai · Reserve storage · Zone B / B 01",
+      "warehouse": "PRIYANT1",
+      "zone": "B",
+      "rack": "B 01",
+      "section": "R03-01",
+      "row": 2,
+      "column": 1,
+      "capacity": 200,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT1/B/B%2001/R03-01/R2C4",
+      "name": "Mumbai · Reserve storage · Zone B / B 01",
+      "warehouse": "PRIYANT1",
+      "zone": "B",
+      "rack": "B 01",
+      "section": "R03-01",
+      "row": 2,
+      "column": 4,
+      "capacity": 200,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT1/B/B%2001/R03-01/R2C3",
+      "name": "Mumbai · Reserve storage · Zone B / B 01",
+      "warehouse": "PRIYANT1",
+      "zone": "B",
+      "rack": "B 01",
+      "section": "R03-01",
+      "row": 2,
+      "column": 3,
+      "capacity": 200,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT1/B/B%2001/R03-01/R1C4",
+      "name": "Mumbai · Reserve storage · Zone B / B 01",
+      "warehouse": "PRIYANT1",
+      "zone": "B",
+      "rack": "B 01",
+      "section": "R03-01",
+      "row": 1,
+      "column": 4,
+      "capacity": 200,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT1/A/R02/R02-01/R3C5",
+      "name": "Mumbai · Reserve storage · Zone A / R02",
+      "warehouse": "PRIYANT1",
+      "zone": "A",
+      "rack": "R02",
+      "section": "R02-01",
+      "row": 3,
+      "column": 5,
+      "capacity": 120,
+      "kind": "Storage"
+    },
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "A",
+      "rack": "R02",
+      "section": "R02-01",
+      "id": "PRIYANT1/A/R02/R02-01/R2C1",
+      "name": "Mumbai · Reserve storage · Zone A / R02",
+      "row": 2,
+      "column": 1,
+      "capacity": 120,
+      "kind": "Storage"
+    },
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "A",
+      "rack": "R02",
+      "section": "R02-01",
+      "id": "PRIYANT1/A/R02/R02-01/R2C2",
+      "name": "Mumbai · Reserve storage · Zone A / R02",
+      "row": 2,
+      "column": 2,
+      "capacity": 120,
+      "kind": "Storage"
+    },
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "A",
+      "rack": "R02",
+      "section": "R02-01",
+      "id": "PRIYANT1/A/R02/R02-01/R1C1",
+      "name": "Mumbai · Reserve storage · Zone A / R02",
+      "row": 1,
+      "column": 1,
+      "capacity": 120,
+      "kind": "Storage"
+    },
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "A",
+      "rack": "R02",
+      "section": "R02-01",
+      "id": "PRIYANT1/A/R02/R02-01/R1C2",
+      "name": "Mumbai · Reserve storage · Zone A / R02",
+      "row": 1,
+      "column": 2,
+      "capacity": 120,
+      "kind": "Storage"
+    },
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "A",
+      "rack": "R02",
+      "section": "R02-01",
+      "id": "PRIYANT1/A/R02/R02-01/R1C3",
+      "name": "Mumbai · Reserve storage · Zone A / R02",
+      "row": 1,
+      "column": 3,
+      "capacity": 120,
+      "kind": "Storage"
+    },
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "A",
+      "rack": "R01",
+      "section": "R01-01",
+      "id": "PRIYANT1/A/R01/R01-01/R2C1",
+      "name": "Mumbai · Reserve storage · Zone A / R01",
+      "row": 2,
+      "column": 1,
+      "capacity": 150,
+      "kind": "Storage"
+    },
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "A",
+      "rack": "R01",
+      "section": "R01-01",
+      "id": "PRIYANT1/A/R01/R01-01/R2C2",
+      "name": "Mumbai · Reserve storage · Zone A / R01",
+      "row": 2,
+      "column": 2,
+      "capacity": 150,
+      "kind": "Storage"
+    },
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "A",
+      "rack": "R01",
+      "section": "R01-01",
+      "id": "PRIYANT1/A/R01/R01-01/R2C3",
+      "name": "Mumbai · Reserve storage · Zone A / R01",
+      "row": 2,
+      "column": 3,
+      "capacity": 150,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT1/E/E%2001/R1C1",
+      "name": "Mumbai · Reserve storage · Zone E / E 01",
+      "warehouse": "PRIYANT1",
+      "zone": "E",
+      "rack": "E 01",
+      "row": 1,
+      "column": 1,
+      "capacity": 10,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT1/E/E%2001/R1C2",
+      "name": "Mumbai · Reserve storage · Zone E / E 01",
+      "warehouse": "PRIYANT1",
+      "zone": "E",
+      "rack": "E 01",
+      "row": 1,
+      "column": 2,
+      "capacity": 10,
+      "kind": "Storage"
+    },
+    {
+      "id": "PRIYANT1/E/E%2001/R1C3",
+      "name": "Mumbai · Reserve storage · Zone E / E 01",
+      "warehouse": "PRIYANT1",
+      "zone": "E",
+      "rack": "E 01",
+      "row": 1,
+      "column": 3,
+      "capacity": 10,
+      "kind": "Storage"
+    },
+    {
+      "id": "P3-RECEIVING",
+      "name": "Bengaluru · Receiving dock · Inbound check-in",
+      "warehouse": "PRIYANT3",
+      "capacity": 80,
+      "kind": "Storage",
+      "zone": "Inbound",
+      "rack": "DOCK-01",
+      "row": 1,
+      "column": 1
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "SUP-01",
+      "name": "UrbanCart Imports"
+    },
+    {
+      "id": "SUP-02",
+      "name": "House & Habitat Co."
+    },
+    {
+      "id": "SUP-03",
+      "name": "ActiveLife Distribution"
+    },
+    {
+      "id": "SUP-04",
+      "name": "Eastern Consumer Goods"
+    },
+    {
+      "id": "SUP-05",
+      "name": "Bharat Home Essentials"
+    }
+  ],
+  "users": [
+    {
+      "id": "admin",
+      "name": "Jordan Miller",
+      "role": "Admin",
+      "password": "",
+      "active": true
+    },
+    {
+      "id": "supervisor",
+      "name": "Morgan Lee",
+      "role": "Supervisor",
+      "password": "",
+      "active": true
+    },
+    {
+      "id": "operator",
+      "name": "Alex Chen",
+      "role": "Operator",
+      "password": "",
+      "active": true
+    },
+    {
+      "id": "viewer",
+      "name": "Sam Taylor",
+      "role": "Viewer",
+      "password": "",
+      "active": true
+    }
+  ],
+  "lots": [
+    {
+      "id": "DEMO-LOT-001",
+      "product": "PRD-001",
+      "batch": "MUM-26-001",
+      "expiry": "2026-12-12",
+      "location": "P1-MUM-01",
+      "qty": 72,
+      "reserved": 60,
+      "warehouse": "PRIYANT1",
+      "putAwayBy": "admin",
+      "putAwayAt": "2026-11-24T10:30:00.000Z"
+    },
+    {
+      "id": "DEMO-LOT-002",
+      "product": "PRD-002",
+      "batch": "MUM-26-002",
+      "expiry": "2099-12-31",
+      "location": "P1-MUM-02",
+      "qty": 4,
+      "reserved": 2,
+      "warehouse": "PRIYANT1",
+      "putAwayBy": "admin",
+      "putAwayAt": "2026-11-24T10:30:00.000Z"
+    },
+    {
+      "id": "DEMO-LOT-003",
+      "product": "PRD-003",
+      "batch": "DEL-26-001",
+      "expiry": "2099-12-31",
+      "location": "P2-DEL-01",
+      "qty": 58,
+      "reserved": 0,
+      "warehouse": "PRIYANT2",
+      "putAwayBy": "admin",
+      "putAwayAt": "2026-11-24T10:30:00.000Z"
+    },
+    {
+      "id": "DEMO-LOT-004",
+      "product": "PRD-004",
+      "batch": "DEL-26-002",
+      "expiry": "2099-12-31",
+      "location": "P2-NCR-02",
+      "qty": 92,
+      "reserved": 0,
+      "warehouse": "PRIYANT2",
+      "putAwayBy": "admin",
+      "putAwayAt": "2026-11-24T10:30:00.000Z"
+    },
+    {
+      "id": "DEMO-LOT-005",
+      "product": "PRD-005",
+      "batch": "BLR-26-001",
+      "expiry": "2027-11-30",
+      "location": "P3-BLR-01",
+      "qty": 66,
+      "reserved": 12,
+      "warehouse": "PRIYANT3",
+      "putAwayBy": "admin",
+      "putAwayAt": "2026-11-24T10:30:00.000Z",
+      "receiptId": "DEMO-RCV-PRIYANT3-001"
+    },
+    {
+      "id": "DEMO-LOT-006",
+      "product": "PRD-006",
+      "batch": "BLR-26-002",
+      "expiry": "2099-12-31",
+      "location": "P3-ELE-02",
+      "qty": 83,
+      "reserved": 18,
+      "warehouse": "PRIYANT3",
+      "putAwayBy": "admin",
+      "putAwayAt": "2026-11-24T10:30:00.000Z",
+      "receiptId": "DEMO-RCV-PRIYANT3-002"
+    },
+    {
+      "id": "DEMO-LOT-007",
+      "product": "PRD-007",
+      "batch": "CHE-26-001",
+      "expiry": "2099-12-31",
+      "location": "P4-CHE-01",
+      "qty": 78,
+      "reserved": 0,
+      "warehouse": "PRIYANT4",
+      "putAwayBy": "admin",
+      "putAwayAt": "2026-11-24T10:30:00.000Z"
+    },
+    {
+      "id": "DEMO-LOT-008",
+      "product": "PRD-008",
+      "batch": "CHE-26-002",
+      "expiry": "2099-12-31",
+      "location": "P4-GUI-02",
+      "qty": 51,
+      "reserved": 0,
+      "warehouse": "PRIYANT4",
+      "putAwayBy": "admin",
+      "putAwayAt": "2026-11-24T10:30:00.000Z"
+    },
+    {
+      "id": "DEMO-LOT-009",
+      "product": "PRD-009",
+      "batch": "KOL-26-001",
+      "expiry": "2099-12-31",
+      "location": "P5-KOL-01",
+      "qty": 39,
+      "reserved": 0,
+      "warehouse": "PRIYANT5",
+      "putAwayBy": "admin",
+      "putAwayAt": "2026-11-24T10:30:00.000Z"
+    },
+    {
+      "id": "DEMO-LOT-010",
+      "product": "PRD-010",
+      "batch": "KOL-26-002",
+      "expiry": "2099-12-31",
+      "location": "P5-SAL-02",
+      "qty": 61,
+      "reserved": 1,
+      "warehouse": "PRIYANT5",
+      "putAwayBy": "admin",
+      "putAwayAt": "2026-11-24T10:30:00.000Z"
+    },
+    {
+      "id": "LOT-837b4293",
+      "product": "PRD-001",
+      "batch": "WH1-001-2611-03",
+      "expiry": "2099-12-31",
+      "location": "P1-MUM-01",
+      "qty": 48,
+      "reserved": 0,
+      "receiptId": "RCV-77e1f918",
+      "putAwayBy": "Jordan Miller",
+      "putAwayAt": "2026-11-19T07:26:37.419Z",
+      "warehouse": "PRIYANT1"
+    },
+    {
+      "id": "LOT-70a4fb8d",
+      "product": "PRD-001",
+      "batch": "WH1-001-2611-03",
+      "expiry": "2099-12-31",
+      "location": "P1-PUN-04",
+      "qty": 2,
+      "reserved": 0,
+      "receiptId": "RCV-77e1f918",
+      "putAwayBy": "Jordan Miller",
+      "putAwayAt": "2026-11-19T07:27:12.550Z",
+      "warehouse": "PRIYANT1"
+    },
+    {
+      "id": "LOT-23da747c",
+      "product": "PRD-002",
+      "batch": "WH1-002-2611-04",
+      "expiry": "2099-12-31",
+      "location": "P1-MUM-02",
+      "qty": 143,
+      "reserved": 0,
+      "receiptId": "RCV-901e3a18",
+      "putAwayBy": "Jordan Miller",
+      "putAwayAt": "2026-11-19T08:05:03.234Z",
+      "warehouse": "PRIYANT1"
+    },
+    {
+      "id": "LOT-033290d6",
+      "product": "PRD-010",
+      "receiptId": "DEMO-RCV-001",
+      "batch": "KOL-26-003",
+      "expiry": "2099-12-31",
+      "location": "P5-KOL-04",
+      "qty": 40,
+      "reserved": 0,
+      "putAwayBy": "Jordan Miller",
+      "putAwayAt": "2026-11-19T12:46:25.148Z",
+      "warehouse": "PRIYANT5"
+    },
+    {
+      "id": "LOT-66bc9d70",
+      "product": "PRD-002",
+      "batch": "WH1-002-2611-06",
+      "expiry": "2099-12-31",
+      "location": "RECEIVING",
+      "qty": 98,
+      "reserved": 0,
+      "receiptId": "RCV-2f3f0bec",
+      "warehouse": "PRIYANT1"
+    },
+    {
+      "id": "LOT-f6f7cbb3",
+      "product": "PRD-002",
+      "batch": "PRIYANT2-261125",
+      "expiry": "2099-12-31",
+      "location": "RECEIVING",
+      "qty": 10,
+      "reserved": 0,
+      "receiptId": "RCV-b99222bd",
+      "warehouse": "PRIYANT2"
+    },
+    {
+      "id": "LOT-84eeb32b",
+      "product": "PRD-003",
+      "batch": "PRIYANT2-261125",
+      "expiry": "2099-12-31",
+      "location": "RECEIVING",
+      "qty": 10,
+      "reserved": 0,
+      "receiptId": "RCV-9edf5b60",
+      "warehouse": "PRIYANT2"
+    },
+    {
+      "id": "LOT-bcc3272b",
+      "product": "PRD-002",
+      "batch": "WH1-002-2611-05",
+      "expiry": "2099-12-31",
+      "location": "PRIYANT1/A/R2/R1C1",
+      "qty": 100,
+      "reserved": 0,
+      "receiptId": "RCV-93c0ec31",
+      "putAwayBy": "Jordan Miller",
+      "putAwayAt": "2026-11-25T09:59:37.126Z",
+      "warehouse": "PRIYANT1"
+    },
+    {
+      "id": "DEMO-LOT-PRIYANT3-RECEIVING",
+      "product": "PRD-009",
+      "receiptId": "DEMO-RCV-PRIYANT3-003",
+      "batch": "BLR-26-003",
+      "expiry": "2099-12-31",
+      "location": "RECEIVING",
+      "warehouse": "PRIYANT3",
+      "qty": 40,
+      "reserved": 0
+    },
+    {
+      "id": "POS-DEMO-003",
+      "product": "PRD-003",
+      "batch": "POS-MUM-003",
+      "expiry": "2099-12-31",
+      "location": "P1-THN-03",
+      "warehouse": "PRIYANT1",
+      "qty": 18,
+      "reserved": 10
+    },
+    {
+      "id": "POS-DEMO-004",
+      "product": "PRD-004",
+      "batch": "POS-MUM-004",
+      "expiry": "2099-12-31",
+      "location": "P1-PUN-04",
+      "warehouse": "PRIYANT1",
+      "qty": 35,
+      "reserved": 10
+    },
+    {
+      "id": "POS-DEMO-005",
+      "product": "PRD-005",
+      "batch": "POS-MUM-005",
+      "expiry": "2027-11-30",
+      "location": "143",
+      "warehouse": "PRIYANT1",
+      "qty": 12,
+      "reserved": 0
+    },
+    {
+      "id": "POS-DEMO-006",
+      "product": "PRD-006",
+      "batch": "POS-MUM-006",
+      "expiry": "2099-12-31",
+      "location": "PRIYANT1/A/R2/R1C1",
+      "warehouse": "PRIYANT1",
+      "qty": 50,
+      "reserved": 12
+    },
+    {
+      "id": "POS-DEMO-007",
+      "product": "PRD-007",
+      "batch": "POS-MUM-007",
+      "expiry": "2099-12-31",
+      "location": "PRIYANT1/B/B%2001/R03-01/R1C1",
+      "warehouse": "PRIYANT1",
+      "qty": 28,
+      "reserved": 0
+    },
+    {
+      "id": "POS-DEMO-008",
+      "product": "PRD-008",
+      "batch": "POS-MUM-008",
+      "expiry": "2099-12-31",
+      "location": "PRIYANT1/B/B%2001/R03-01/R2C1",
+      "warehouse": "PRIYANT1",
+      "qty": 14,
+      "reserved": 0
+    },
+    {
+      "id": "POS-DEMO-009",
+      "product": "PRD-009",
+      "batch": "POS-MUM-009",
+      "expiry": "2099-12-31",
+      "location": "PRIYANT1/B/B%2001/R03-01/R2C2",
+      "warehouse": "PRIYANT1",
+      "qty": 22,
+      "reserved": 0
+    },
+    {
+      "id": "POS-DEMO-010",
+      "product": "PRD-010",
+      "batch": "POS-MUM-010",
+      "expiry": "2099-12-31",
+      "location": "PRIYANT1/B/B%2001/R03-01/R2C3",
+      "warehouse": "PRIYANT1",
+      "qty": 8,
+      "reserved": 0
+    }
+  ],
+  "receipts": [
+    {
+      "id": "DEMO-RCV-001",
+      "supplier": "SUP-01",
+      "product": "PRD-010",
+      "expected": 40,
+      "received": 40,
+      "damaged": 0,
+      "accepted": 40,
+      "batch": "KOL-26-003",
+      "expiry": "2099-12-31",
+      "status": "Awaiting put away",
+      "grn": "GRN-PRIYANT5-001",
+      "note": "Inbound replenishment · Foldable Raincoat · quality checked at receiving",
+      "warehouse": "PRIYANT5",
+      "receivingLocation": "RECEIVING",
+      "putAwayBy": "Jordan Miller",
+      "putAwayAt": "2026-11-19T12:46:25.148Z"
+    },
+    {
+      "id": "RCV-a52fa964",
+      "supplier": "SUP-03",
+      "product": "PRD-008",
+      "expected": 50,
+      "received": 50,
+      "damaged": 0,
+      "accepted": 50,
+      "batch": "WH1-008-2611-02",
+      "expiry": "2099-12-31",
+      "status": "Stored",
+      "grn": "GRN-PRIYANT1-002",
+      "note": "Inbound replenishment · Yoga Mat · quality checked at receiving",
+      "warehouse": "PRIYANT1",
+      "receivingLocation": "P1-MUM-02",
+      "putAwayBy": "Jordan Miller",
+      "putAwayAt": "2026-11-19T12:47:45.890Z"
+    },
+    {
+      "id": "RCV-77e1f918",
+      "supplier": "SUP-01",
+      "product": "PRD-001",
+      "expected": 100,
+      "received": 50,
+      "damaged": 0,
+      "accepted": 50,
+      "batch": "WH1-001-2611-03",
+      "expiry": "2099-12-31",
+      "status": "Stored",
+      "grn": "GRN-PRIYANT1-003",
+      "note": "Inbound replenishment · Wireless Headphones · quality checked at receiving",
+      "warehouse": "PRIYANT1",
+      "receivingLocation": "P1-MUM-02",
+      "putAwayBy": "Jordan Miller",
+      "putAwayAt": "2026-11-19T07:27:12.550Z"
+    },
+    {
+      "id": "RCV-901e3a18",
+      "supplier": "SUP-02",
+      "product": "PRD-002",
+      "expected": 143,
+      "received": 143,
+      "damaged": 0,
+      "accepted": 143,
+      "batch": "WH1-002-2611-04",
+      "expiry": "2099-12-31",
+      "status": "Stored",
+      "grn": "GRN-PRIYANT1-004",
+      "note": "Inbound replenishment · Ceramic Pour-Over Set · quality checked at receiving",
+      "warehouse": "PRIYANT1",
+      "receivingLocation": "P1-MUM-02",
+      "putAwayBy": "Jordan Miller",
+      "putAwayAt": "2026-11-19T08:05:03.234Z"
+    },
+    {
+      "id": "RCV-93c0ec31",
+      "supplier": "SUP-02",
+      "product": "PRD-002",
+      "expected": 100,
+      "received": 100,
+      "damaged": 0,
+      "accepted": 100,
+      "batch": "WH1-002-2611-05",
+      "expiry": "2099-12-31",
+      "status": "Awaiting put away",
+      "grn": "GRN-PRIYANT1-005",
+      "note": "Inbound replenishment · Ceramic Pour-Over Set · quality checked at receiving",
+      "warehouse": "PRIYANT1",
+      "receivingLocation": "RECEIVING",
+      "manufacturingDate": "2026-11-23",
+      "rejected": 0,
+      "putAwayBy": "Jordan Miller",
+      "putAwayAt": "2026-11-25T09:59:37.126Z"
+    },
+    {
+      "id": "RCV-2f3f0bec",
+      "supplier": "SUP-02",
+      "product": "PRD-002",
+      "expected": 98,
+      "received": 98,
+      "damaged": 0,
+      "accepted": 98,
+      "batch": "WH1-002-2611-06",
+      "expiry": "2099-12-31",
+      "status": "Awaiting put away",
+      "grn": "GRN-PRIYANT1-006",
+      "note": "Inbound replenishment · Ceramic Pour-Over Set · quality checked at receiving",
+      "warehouse": "PRIYANT1",
+      "receivingLocation": "RECEIVING",
+      "rejected": 0
+    },
+    {
+      "id": "RCV-b99222bd",
+      "supplier": "SUP-02",
+      "product": "PRD-002",
+      "expected": 10,
+      "received": 10,
+      "damaged": 0,
+      "accepted": 10,
+      "batch": "PRIYANT2-261125",
+      "expiry": "2099-12-31",
+      "status": "Awaiting put away",
+      "grn": "GRN-PRIYANT2-007",
+      "note": "Inbound replenishment · Ceramic Pour-Over Set · quality checked at receiving",
+      "warehouse": "PRIYANT2",
+      "receivingLocation": "RECEIVING",
+      "manufacturingDate": "2026-11-25",
+      "rejected": 0
+    },
+    {
+      "id": "RCV-9edf5b60",
+      "supplier": "SUP-01",
+      "product": "PRD-003",
+      "expected": 10,
+      "received": 10,
+      "damaged": 0,
+      "accepted": 10,
+      "batch": "PRIYANT2-261125",
+      "expiry": "2099-12-31",
+      "status": "Awaiting put away",
+      "grn": "GRN-PRIYANT2-008",
+      "note": "Inbound replenishment · Everyday Backpack · quality checked at receiving",
+      "warehouse": "PRIYANT2",
+      "receivingLocation": "RECEIVING",
+      "manufacturingDate": "2026-11-25",
+      "rejected": 0
+    },
+    {
+      "id": "DEMO-RCV-PRIYANT3-001",
+      "supplier": "SUP-04",
+      "product": "PRD-005",
+      "expected": 66,
+      "received": 66,
+      "damaged": 0,
+      "accepted": 66,
+      "batch": "BLR-26-001",
+      "expiry": "2027-11-30",
+      "status": "Stored",
+      "grn": "GRN-BLR-001",
+      "note": "Inbound replenishment · quality checked and put away",
+      "warehouse": "PRIYANT3",
+      "receivingLocation": "P3-BLR-01",
+      "purchaseOrder": "PO-2026-1125",
+      "manufacturingDate": "2026-10-01",
+      "putAwayBy": "operator",
+      "putAwayAt": "2026-11-24T10:30:00.000Z"
+    },
+    {
+      "id": "DEMO-RCV-PRIYANT3-002",
+      "supplier": "SUP-05",
+      "product": "PRD-006",
+      "expected": 83,
+      "received": 83,
+      "damaged": 0,
+      "accepted": 83,
+      "batch": "BLR-26-002",
+      "expiry": "2099-12-31",
+      "status": "Stored",
+      "grn": "GRN-BLR-002",
+      "note": "Inbound replenishment · barcode and quantity verified",
+      "warehouse": "PRIYANT3",
+      "receivingLocation": "P3-ELE-02",
+      "purchaseOrder": "PO-2026-1125",
+      "putAwayBy": "operator",
+      "putAwayAt": "2026-11-24T11:15:00.000Z"
+    },
+    {
+      "id": "DEMO-RCV-PRIYANT3-003",
+      "supplier": "SUP-05",
+      "product": "PRD-009",
+      "expected": 48,
+      "received": 44,
+      "damaged": 4,
+      "accepted": 40,
+      "batch": "BLR-26-003",
+      "expiry": "2099-12-31",
+      "status": "Quality hold",
+      "grn": "GRN-BLR-003",
+      "note": "Short receipt · four units held for supplier review",
+      "warehouse": "PRIYANT3",
+      "receivingLocation": "RECEIVING",
+      "purchaseOrder": "PO-2026-1125",
+      "rejected": 4
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-d33c5d28",
+      "customer": "Bharat Home Store",
+      "product": "PRD-002",
+      "qty": 1,
+      "picked": 0,
+      "allocations": [],
+      "status": "Cancelled",
+      "assignee": "operator",
+      "weight": 0,
+      "dimensions": "",
+      "material": "",
+      "courier": "",
+      "tracking": "",
+      "delivery": "",
+      "orderType": "Customer Order",
+      "lines": [
+        {
+          "product": "PRD-002",
+          "qty": 1,
+          "picked": 0,
+          "packed": 0
+        }
+      ],
+      "backordered": 0,
+      "createdBy": "Jordan Miller",
+      "createdAt": "2026-11-19T07:14:26.036Z"
+    },
+    {
+      "id": "ORD-4a2c0d9b",
+      "customer": "UrbanCart Online",
+      "product": "PRD-002",
+      "qty": 40,
+      "picked": 40,
+      "allocations": [
+        {
+          "lot": "DEMO-LOT-002",
+          "product": "PRD-002",
+          "qty": 40
+        }
+      ],
+      "status": "Dispatched",
+      "assignee": "operator",
+      "weight": 10,
+      "dimensions": "100",
+      "material": "Plastic bag",
+      "courier": "Courier",
+      "tracking": "abc",
+      "delivery": "Delivery exception",
+      "orderType": "Customer Order",
+      "lines": [
+        {
+          "product": "PRD-002",
+          "qty": 40,
+          "picked": 40,
+          "packed": 40
+        }
+      ],
+      "backordered": 0,
+      "createdBy": "Jordan Miller",
+      "createdAt": "2026-11-19T07:15:12.251Z",
+      "pickedBy": "Jordan Miller",
+      "pickedAt": "2026-11-19T07:16:32.122Z",
+      "packedBy": "Jordan Miller",
+      "packedAt": "2026-11-19T07:17:07.230Z",
+      "dispatchedBy": "Jordan Miller",
+      "dispatchedAt": "2026-11-19T07:17:31.912Z",
+      "vehicleNumber": "",
+      "receiverStore": "",
+      "dispatchNote": "",
+      "warehouse": "PRIYANT1"
+    },
+    {
+      "id": "ORD-df922589",
+      "customer": "UrbanCart Online",
+      "product": "PRD-002",
+      "qty": 1,
+      "picked": 1,
+      "allocations": [
+        {
+          "lot": "DEMO-LOT-002",
+          "product": "PRD-002",
+          "qty": 1
+        }
+      ],
+      "status": "Picked",
+      "assignee": "operator",
+      "weight": 0,
+      "dimensions": "",
+      "material": "",
+      "courier": "",
+      "tracking": "",
+      "delivery": "",
+      "orderType": "Customer Order",
+      "lines": [
+        {
+          "product": "PRD-002",
+          "qty": 1,
+          "picked": 1,
+          "packed": 0
+        }
+      ],
+      "backordered": 0,
+      "createdBy": "Jordan Miller",
+      "createdAt": "2026-11-19T07:36:59.082Z",
+      "warehouse": "PRIYANT1",
+      "pickedBy": "Jordan Miller",
+      "pickedAt": "2026-11-25T10:59:01.262Z"
+    },
+    {
+      "id": "ORD-c357d7b7",
+      "customer": "UrbanCart Online",
+      "product": "PRD-002",
+      "qty": 1,
+      "picked": 1,
+      "allocations": [
+        {
+          "lot": "DEMO-LOT-002",
+          "product": "PRD-002",
+          "qty": 1
+        }
+      ],
+      "status": "Picked",
+      "assignee": "operator",
+      "weight": 0,
+      "dimensions": "",
+      "material": "",
+      "courier": "",
+      "tracking": "",
+      "delivery": "",
+      "orderType": "Customer Order",
+      "lines": [
+        {
+          "product": "PRD-002",
+          "qty": 1,
+          "picked": 1,
+          "packed": 0
+        }
+      ],
+      "backordered": 0,
+      "createdBy": "Jordan Miller",
+      "createdAt": "2026-11-19T08:02:42.429Z",
+      "warehouse": "PRIYANT1",
+      "pickedBy": "Jordan Miller",
+      "pickedAt": "2026-11-25T10:59:01.250Z"
+    },
+    {
+      "id": "ORD-29a91b0f",
+      "customer": "Northstar Retail Stores",
+      "product": "PRD-008",
+      "qty": 50,
+      "picked": 50,
+      "allocations": [
+        {
+          "lot": "LOT-db51a2ed",
+          "product": "PRD-008",
+          "qty": 50
+        }
+      ],
+      "status": "Dispatched",
+      "assignee": "operator",
+      "weight": 100,
+      "dimensions": "100",
+      "material": "Plastic bag",
+      "courier": "Courier",
+      "tracking": "abc",
+      "delivery": "In transit",
+      "orderType": "Customer Order",
+      "lines": [
+        {
+          "product": "PRD-008",
+          "qty": 50,
+          "picked": 50,
+          "packed": 50
+        }
+      ],
+      "backordered": 0,
+      "createdBy": "Jordan Miller",
+      "createdAt": "2026-11-19T12:48:31.469Z",
+      "pickedBy": "Jordan Miller",
+      "pickedAt": "2026-11-19T12:49:59.072Z",
+      "packedBy": "Jordan Miller",
+      "packedAt": "2026-11-19T12:50:52.195Z",
+      "dispatchedBy": "Jordan Miller",
+      "dispatchedAt": "2026-11-19T12:52:04.063Z",
+      "vehicleNumber": "1458",
+      "receiverStore": "1",
+      "dispatchNote": "NICE"
+    },
+    {
+      "id": "ORD-9fea9a89",
+      "customer": "Maya Shah",
+      "product": "PRD-001",
+      "qty": 50,
+      "picked": 0,
+      "allocations": [
+        {
+          "lot": "DEMO-LOT-001",
+          "product": "PRD-001",
+          "qty": 50
+        }
+      ],
+      "status": "Reserved",
+      "assignee": "operator",
+      "weight": 0,
+      "dimensions": "",
+      "material": "",
+      "courier": "",
+      "tracking": "",
+      "delivery": "",
+      "orderType": "Customer Order",
+      "lines": [
+        {
+          "product": "PRD-001",
+          "qty": 50,
+          "picked": 0,
+          "packed": 0
+        }
+      ],
+      "backordered": 0,
+      "createdBy": "Jordan Miller",
+      "createdAt": "2026-11-20T11:03:01.886Z",
+      "warehouse": "PRIYANT1"
+    },
+    {
+      "id": "ORD-DEMO-BLR-001",
+      "customer": "Bengaluru Retail Partner",
+      "product": "PRD-006",
+      "qty": 18,
+      "picked": 0,
+      "allocations": [
+        {
+          "lot": "DEMO-LOT-006",
+          "product": "PRD-006",
+          "qty": 18
+        }
+      ],
+      "status": "Reserved",
+      "assignee": "operator",
+      "weight": 7.2,
+      "dimensions": "40 × 30 × 20 cm",
+      "material": "Corrugated carton",
+      "courier": "BlueDart",
+      "tracking": "",
+      "delivery": "2026-11-28",
+      "orderType": "Customer Order",
+      "warehouse": "PRIYANT3",
+      "lines": [
+        {
+          "product": "PRD-006",
+          "qty": 18,
+          "picked": 0,
+          "packed": 0
+        }
+      ],
+      "createdBy": "admin",
+      "createdAt": "2026-11-25T06:45:00.000Z"
+    },
+    {
+      "id": "ORD-DEMO-BLR-002",
+      "customer": "Northstar Indiranagar Store",
+      "product": "PRD-005",
+      "qty": 12,
+      "picked": 12,
+      "allocations": [
+        {
+          "lot": "DEMO-LOT-005",
+          "product": "PRD-005",
+          "qty": 12
+        }
+      ],
+      "status": "Packed",
+      "assignee": "operator",
+      "weight": 5.4,
+      "dimensions": "35 × 25 × 18 cm",
+      "material": "Mailer carton",
+      "courier": "Delhivery",
+      "tracking": "",
+      "delivery": "2026-11-27",
+      "orderType": "Customer Order",
+      "warehouse": "PRIYANT3",
+      "lines": [
+        {
+          "product": "PRD-005",
+          "qty": 12,
+          "picked": 12,
+          "packed": 12
+        }
+      ],
+      "createdBy": "admin",
+      "createdAt": "2026-11-24T11:30:00.000Z",
+      "pickedBy": "Alex Chen",
+      "pickedAt": "2026-11-25T05:45:00.000Z",
+      "packedBy": "Alex Chen",
+      "packedAt": "2026-11-25T06:20:00.000Z"
+    },
+    {
+      "id": "ORD-DEMO-BLR-003",
+      "customer": "Bengaluru Retail Partner",
+      "product": "PRD-005",
+      "qty": 6,
+      "picked": 6,
+      "allocations": [
+        {
+          "lot": "DEMO-LOT-005",
+          "product": "PRD-005",
+          "qty": 6
+        }
+      ],
+      "status": "Dispatched",
+      "assignee": "operator",
+      "weight": 2.8,
+      "dimensions": "30 × 20 × 15 cm",
+      "material": "Mailer carton",
+      "courier": "BlueDart",
+      "tracking": "BD-BLR-20261125-003",
+      "delivery": "2026-11-26",
+      "orderType": "Customer Order",
+      "warehouse": "PRIYANT3",
+      "lines": [
+        {
+          "product": "PRD-005",
+          "qty": 6,
+          "picked": 6,
+          "packed": 6
+        }
+      ],
+      "createdBy": "admin",
+      "createdAt": "2026-11-23T09:00:00.000Z",
+      "pickedBy": "Alex Chen",
+      "pickedAt": "2026-11-24T10:00:00.000Z",
+      "packedBy": "Alex Chen",
+      "packedAt": "2026-11-24T10:20:00.000Z",
+      "dispatchedBy": "Jordan Miller",
+      "dispatchedAt": "2026-11-25T04:30:00.000Z",
+      "manifestReference": "MAN-BLR-1125-03"
+    },
+    {
+      "id": "ORD-ec9961aa",
+      "customer": "Priyant 1",
+      "product": "PRD-003",
+      "qty": 42,
+      "picked": 0,
+      "allocations": [
+        {
+          "lot": "POS-DEMO-003",
+          "product": "PRD-003",
+          "qty": 10
+        },
+        {
+          "lot": "DEMO-LOT-001",
+          "product": "PRD-001",
+          "qty": 10
+        },
+        {
+          "lot": "POS-DEMO-004",
+          "product": "PRD-004",
+          "qty": 10
+        },
+        {
+          "lot": "POS-DEMO-006",
+          "product": "PRD-006",
+          "qty": 12
+        }
+      ],
+      "status": "Reserved",
+      "assignee": "",
+      "weight": 0,
+      "dimensions": "",
+      "material": "",
+      "courier": "",
+      "tracking": "",
+      "delivery": "",
+      "orderType": "Customer Order",
+      "warehouse": "PRIYANT1",
+      "shippingAddress": "Nashik 422001",
+      "shippingCity": "Nashik",
+      "shippingPostalCode": "422001",
+      "shippingPhone": "07588988382",
+      "lines": [
+        {
+          "product": "PRD-003",
+          "qty": 10,
+          "picked": 0,
+          "packed": 0
+        },
+        {
+          "product": "PRD-001",
+          "qty": 10,
+          "picked": 0,
+          "packed": 0
+        },
+        {
+          "product": "PRD-004",
+          "qty": 10,
+          "picked": 0,
+          "packed": 0
+        },
+        {
+          "product": "PRD-006",
+          "qty": 12,
+          "picked": 0,
+          "packed": 0
+        }
+      ],
+      "backordered": 0,
+      "createdBy": "Jordan Miller",
+      "createdAt": "2026-12-02T09:51:32.285Z"
+    },
+    {
+      "id": "ORD-5f5d5e05",
+      "customer": "Priyant 1",
+      "product": "PRD-010",
+      "qty": 1,
+      "picked": 0,
+      "allocations": [
+        {
+          "lot": "DEMO-LOT-010",
+          "product": "PRD-010",
+          "qty": 1
+        }
+      ],
+      "status": "Reserved",
+      "assignee": "",
+      "weight": 0,
+      "dimensions": "",
+      "material": "",
+      "courier": "",
+      "tracking": "",
+      "delivery": "",
+      "orderType": "Customer Order",
+      "warehouse": "PRIYANT5",
+      "shippingAddress": "Nashik 422001",
+      "shippingCity": "Nashik",
+      "shippingPostalCode": "422001",
+      "shippingPhone": "07588988382",
+      "lines": [
+        {
+          "product": "PRD-010",
+          "qty": 1,
+          "picked": 0,
+          "packed": 0
+        }
+      ],
+      "backordered": 0,
+      "createdBy": "Jordan Miller",
+      "createdAt": "2026-12-02T10:40:17.811Z"
+    }
+  ],
+  "approvals": [],
+  "returns": [],
+  "events": [
+    {
+      "id": "EVT-58b94ca4",
+      "at": "2026-12-02T11:40:23.910Z",
+      "actor": "Jordan Miller",
+      "action": "updateLotTraceability",
+      "reference": "DEMO-LOT-001",
+      "detail": "Updated DEMO-LOT-001 traceability from batch MUM-26-001, expiry 2099-12-31 to batch MUM-26-001, expiry 2026-12-12"
+    },
+    {
+      "id": "EVT-9b43a47b",
+      "at": "2026-12-02T10:40:17.811Z",
+      "actor": "Jordan Miller",
+      "action": "order",
+      "reference": "ORD-5f5d5e05",
+      "detail": "Reserved 1 units using earliest expiry first"
+    },
+    {
+      "id": "EVT-1fc31164",
+      "at": "2026-12-02T09:51:32.285Z",
+      "actor": "Jordan Miller",
+      "action": "order",
+      "reference": "ORD-ec9961aa",
+      "detail": "Reserved 42 units using earliest expiry first"
+    },
+    {
+      "id": "EVT-16e83e1c",
+      "at": "2026-12-02T07:37:31.741Z",
+      "actor": "Jordan Miller",
+      "action": "purchaseOrder",
+      "reference": "PO-20261202-006",
+      "detail": "Purchase order PO-20261202-006 created"
+    },
+    {
+      "id": "EVT-7489bcff",
+      "at": "2026-11-27T07:14:09.977Z",
+      "actor": "Jordan Miller",
+      "action": "updateProductPrice",
+      "reference": "PRD-001",
+      "detail": "Updated Wireless Headphones price to ₹2,499"
+    },
+    {
+      "id": "EVT-e3c1264c",
+      "at": "2026-11-26T11:08:09.488Z",
+      "actor": "Jordan Miller",
+      "action": "updateProductPrice",
+      "reference": "PRD-001",
+      "detail": "Updated Wireless Headphones price to ₹2,498"
+    },
+    {
+      "id": "EVT-b0eaae88",
+      "at": "2026-11-26T11:07:54.833Z",
+      "actor": "Jordan Miller",
+      "action": "eslDevice",
+      "reference": "asdfasdew324324",
+      "detail": "Synced ESL asdfasdew324324"
+    },
+    {
+      "id": "EVT-04e10fad",
+      "at": "2026-11-26T10:58:49.939Z",
+      "actor": "Jordan Miller",
+      "action": "eslDevice",
+      "reference": "asdfasdew324324",
+      "detail": "Registered ESL asdfasdew324324"
+    },
+    {
+      "id": "EVT-a8d61a76",
+      "at": "2026-11-26T10:58:34.163Z",
+      "actor": "Jordan Miller",
+      "action": "eslDevice",
+      "reference": "ESL-001",
+      "detail": "Unlinked ESL ESL-001 and left it unassigned"
+    },
+    {
+      "id": "EVT-1f373ebc",
+      "at": "2026-11-26T10:57:41.037Z",
+      "actor": "Jordan Miller",
+      "action": "eslDevice",
+      "reference": "ALL-INVENTORY-POSITIONS",
+      "detail": "Registered ESLs for every inventory position"
+    },
+    {
+      "id": "EVT-7a8b8aa9",
+      "at": "2026-11-26T10:52:57.992Z",
+      "actor": "Jordan Miller",
+      "action": "eslDevice",
+      "reference": "ALL-INVENTORY-POSITIONS",
+      "detail": "Registered ESLs for every inventory position"
+    },
+    {
+      "id": "EVT-DEMO-BLR-DISPATCH",
+      "at": "2026-11-25T04:30:00.000Z",
+      "actor": "Jordan Miller",
+      "action": "dispatch",
+      "reference": "ORD-DEMO-BLR-003",
+      "detail": "Dispatched 6 units via BlueDart · manifest MAN-BLR-1125-03"
+    },
+    {
+      "id": "EVT-DEMO-BLR-PACK",
+      "at": "2026-11-25T06:20:00.000Z",
+      "actor": "Alex Chen",
+      "action": "pack",
+      "reference": "ORD-DEMO-BLR-002",
+      "detail": "Packed and verified 12 units for dispatch"
+    },
+    {
+      "id": "EVT-DEMO-BLR-PICK",
+      "at": "2026-11-25T05:45:00.000Z",
+      "actor": "Alex Chen",
+      "action": "pick",
+      "reference": "ORD-DEMO-BLR-002",
+      "detail": "Picked 12/12 units of PRD-005 for Northstar Indiranagar Store"
+    },
+    {
+      "id": "EVT-DEMO-BLR-RECEIPT",
+      "at": "2026-11-25T07:30:00.000Z",
+      "actor": "Alex Chen",
+      "action": "receiptStarted",
+      "reference": "PO-2026-1125",
+      "detail": "Receiving started for 44 units of Terracotta Planter; 4 units held for review"
+    },
+    {
+      "id": "EVT-8897c46a",
+      "at": "2026-11-25T10:59:01.262Z",
+      "actor": "Jordan Miller",
+      "action": "pick",
+      "reference": "ORD-df922589",
+      "detail": "Picked 1/1 of PRD-002 by Jordan Miller; 0 released from reservation. "
+    },
+    {
+      "id": "EVT-5752bf10",
+      "at": "2026-11-25T10:59:01.251Z",
+      "actor": "Jordan Miller",
+      "action": "pick",
+      "reference": "ORD-c357d7b7",
+      "detail": "Picked 1/1 of PRD-002 by Jordan Miller; 0 released from reservation. "
+    },
+    {
+      "id": "EVT-DATA-PROFILE-2026-11",
+      "at": "2026-11-25T06:00:00.000Z",
+      "actor": "admin",
+      "action": "dataProfileApplied",
+      "reference": "northstar-operations-2026-11-v2",
+      "detail": "Applied Northstar multi-warehouse operating data profile"
+    },
+    {
+      "id": "EVT-DATA-PROFILE-2026-11",
+      "at": "2026-11-25T06:00:00.000Z",
+      "actor": "admin",
+      "action": "dataProfileApplied",
+      "reference": "northstar-operations-2026-11",
+      "detail": "Applied Northstar multi-warehouse operating data profile"
+    },
+    {
+      "id": "EVT-4b491c12",
+      "at": "2026-11-25T09:59:37.126Z",
+      "actor": "Jordan Miller",
+      "action": "putaway",
+      "reference": "LOT-653ab650",
+      "detail": "100 units moved from RECEIVING to PRIYANT1/A/R2/R1C1 by Jordan Miller"
+    },
+    {
+      "id": "EVT-ca11feef",
+      "at": "2026-11-25T09:59:10.418Z",
+      "actor": "Jordan Miller",
+      "action": "receiveReconciliation",
+      "reference": "RECON-f2da42ab",
+      "detail": "Confirmed barcode reconciliation for 2 batch lines. Assigned batches: PRIYANT2-261125, PRIYANT2-261125"
+    },
+    {
+      "id": "EVT-eef080df",
+      "at": "2026-11-25T09:59:10.418Z",
+      "actor": "Jordan Miller",
+      "action": "receive",
+      "reference": "RCV-9edf5b60",
+      "detail": "GRN-15f2dc8a: accepted 10; damaged 0; missing 0; quality Passed. Barcode reconciliation"
+    },
+    {
+      "id": "EVT-ad2aebf4",
+      "at": "2026-11-25T09:59:10.416Z",
+      "actor": "Jordan Miller",
+      "action": "receive",
+      "reference": "RCV-b99222bd",
+      "detail": "GRN-74fb7a96: accepted 10; damaged 0; missing 0; quality Passed. Barcode reconciliation"
+    },
+    {
+      "id": "EVT-f73fbe8a",
+      "at": "2026-11-23T05:57:47.051Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/E/E%2001/E%2001-01",
+      "detail": "Removed row 2"
+    },
+    {
+      "id": "EVT-42b63608",
+      "at": "2026-11-23T05:57:39.242Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Removed column 9"
+    },
+    {
+      "id": "EVT-7f69fa54",
+      "at": "2026-11-23T05:57:33.649Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Removed column 8"
+    },
+    {
+      "id": "EVT-c1c3dbe8",
+      "at": "2026-11-23T05:57:28.042Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Removed column 6"
+    },
+    {
+      "id": "EVT-c4273c10",
+      "at": "2026-11-23T05:57:18.377Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R%2003/R2-01",
+      "detail": "Removed row 2"
+    },
+    {
+      "id": "EVT-3b90ee58",
+      "at": "2026-11-23T05:57:15.031Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R%2003/R2-01",
+      "detail": "Removed row 3"
+    },
+    {
+      "id": "EVT-e7a01af9",
+      "at": "2026-11-23T05:57:11.396Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R%2003/R2-01",
+      "detail": "Removed row 4"
+    },
+    {
+      "id": "EVT-bdbb02c1",
+      "at": "2026-11-23T05:56:54.941Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/C/R04/R04-01",
+      "detail": "Removed row 1"
+    },
+    {
+      "id": "EVT-75401ad3",
+      "at": "2026-11-23T05:56:45.767Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/B/B%2001/R03-01",
+      "detail": "Removed row 3"
+    },
+    {
+      "id": "EVT-701b4947",
+      "at": "2026-11-23T05:48:43.810Z",
+      "actor": "Jordan Miller",
+      "action": "receiveReconciliation",
+      "reference": "RECON-5934387e",
+      "detail": "Confirmed barcode reconciliation for 2 batch lines"
+    },
+    {
+      "id": "EVT-2929732f",
+      "at": "2026-11-23T05:48:43.809Z",
+      "actor": "Jordan Miller",
+      "action": "receive",
+      "reference": "RCV-2f3f0bec",
+      "detail": "GRN-e519a805: accepted 98; damaged 0; missing 0; quality Passed. Barcode reconciliation"
+    },
+    {
+      "id": "EVT-bfd38c36",
+      "at": "2026-11-23T05:48:43.808Z",
+      "actor": "Jordan Miller",
+      "action": "receive",
+      "reference": "RCV-93c0ec31",
+      "detail": "GRN-e786f5f4: accepted 100; damaged 0; missing 0; quality Passed. Barcode reconciliation"
+    },
+    {
+      "id": "EVT-9242fe99",
+      "at": "2026-11-20T11:03:01.886Z",
+      "actor": "Jordan Miller",
+      "action": "order",
+      "reference": "ORD-9fea9a89",
+      "detail": "Reserved 50 units using earliest expiry first"
+    },
+    {
+      "id": "EVT-202e5174",
+      "at": "2026-11-20T05:32:16.746Z",
+      "actor": "Jordan Miller",
+      "action": "sampleProduct",
+      "reference": "SAMPLE-RICE",
+      "detail": "Updated sample product SAMPLE-RICE"
+    },
+    {
+      "id": "EVT-103a9102",
+      "at": "2026-11-20T05:30:39.810Z",
+      "actor": "Jordan Miller",
+      "action": "sampleProduct",
+      "reference": "SAMPLE-BISCUITS",
+      "detail": "Updated sample product SAMPLE-BISCUITS"
+    },
+    {
+      "id": "EVT-b2ce16c2",
+      "at": "2026-11-20T05:30:01.061Z",
+      "actor": "Jordan Miller",
+      "action": "sampleProduct",
+      "reference": "SAMPLE-BANANA",
+      "detail": "Updated sample product SAMPLE-BANANA"
+    },
+    {
+      "id": "EVT-73bdc77a",
+      "at": "2026-11-20T05:29:41.111Z",
+      "actor": "Jordan Miller",
+      "action": "sampleProduct",
+      "reference": "SAMPLE-APPLE",
+      "detail": "Updated sample product SAMPLE-APPLE"
+    },
+    {
+      "id": "EVT-8fecf3f9",
+      "at": "2026-11-20T05:29:18.786Z",
+      "actor": "Jordan Miller",
+      "action": "sampleProduct",
+      "reference": "SAMPLE-MILK",
+      "detail": "Updated sample product SAMPLE-MILK"
+    },
+    {
+      "id": "EVT-c76c0304",
+      "at": "2026-11-20T05:14:09.604Z",
+      "actor": "Jordan Miller",
+      "action": "sampleProduct",
+      "reference": "SAMPLE-MILK",
+      "detail": "Updated sample product SAMPLE-MILK"
+    },
+    {
+      "id": "EVT-d552aa0a",
+      "at": "2026-11-19T12:54:12.087Z",
+      "actor": "Jordan Miller",
+      "action": "configureRack",
+      "reference": "PRIYANT1 / E / E 01",
+      "detail": "Configured rack as 2 rows by 3 columns"
+    },
+    {
+      "id": "EVT-7b0524ff",
+      "at": "2026-11-19T12:53:58.721Z",
+      "actor": "Jordan Miller",
+      "action": "createLayoutZone",
+      "reference": "PRIYANT1/E",
+      "detail": "Created warehouse zone"
+    },
+    {
+      "id": "EVT-a0a419f2",
+      "at": "2026-11-19T12:53:46.337Z",
+      "actor": "Jordan Miller",
+      "action": "editMapGroup",
+      "reference": "Zone E",
+      "detail": "Removed Zone E"
+    },
+    {
+      "id": "EVT-2025604a",
+      "at": "2026-11-19T12:52:04.063Z",
+      "actor": "Jordan Miller",
+      "action": "dispatch",
+      "reference": "ORD-29a91b0f",
+      "detail": "Dispatched 50 with Courier, tracking abc; physical stock deducted once"
+    },
+    {
+      "id": "EVT-0c02dad9",
+      "at": "2026-11-19T12:50:52.195Z",
+      "actor": "Jordan Miller",
+      "action": "pack",
+      "reference": "ORD-29a91b0f",
+      "detail": "50 packed by Jordan Miller; 100 kg; 100; Plastic bag"
+    },
+    {
+      "id": "EVT-0ab52766",
+      "at": "2026-11-19T12:49:59.072Z",
+      "actor": "Jordan Miller",
+      "action": "pick",
+      "reference": "ORD-29a91b0f",
+      "detail": "Picked 50/50 of PRD-008 by Jordan Miller; 0 released from reservation. "
+    },
+    {
+      "id": "EVT-06192e51",
+      "at": "2026-11-19T12:49:08.048Z",
+      "actor": "Jordan Miller",
+      "action": "assign",
+      "reference": "ORD-29a91b0f",
+      "detail": "Assigned to Alex Chen"
+    },
+    {
+      "id": "EVT-52b3209e",
+      "at": "2026-11-19T12:48:31.469Z",
+      "actor": "Jordan Miller",
+      "action": "order",
+      "reference": "ORD-29a91b0f",
+      "detail": "Reserved 50 units using earliest expiry first"
+    },
+    {
+      "id": "EVT-7f926068",
+      "at": "2026-11-19T12:47:45.890Z",
+      "actor": "Jordan Miller",
+      "action": "putaway",
+      "reference": "LOT-f88ddefd",
+      "detail": "50 units moved from RECEIVING to PRIYANT1/Zone%20E/E%2001/R3C4 by Jordan Miller"
+    },
+    {
+      "id": "EVT-fd3a4a0c",
+      "at": "2026-11-19T12:46:25.148Z",
+      "actor": "Jordan Miller",
+      "action": "putaway",
+      "reference": "DEMO-LOT-011",
+      "detail": "40 units moved from RECEIVING to P5-KOL-04 by Jordan Miller"
+    },
+    {
+      "id": "EVT-757f57f0",
+      "at": "2026-11-19T12:41:35.631Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/Zone%20E/E%2001/E%2001-01",
+      "detail": "Removed column 5"
+    },
+    {
+      "id": "EVT-3333c97b",
+      "at": "2026-11-19T12:41:31.085Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/Zone%20E/E%2001/E%2001-01",
+      "detail": "Removed row 2"
+    },
+    {
+      "id": "EVT-8a0e894a",
+      "at": "2026-11-19T12:41:21.819Z",
+      "actor": "Jordan Miller",
+      "action": "configureRack",
+      "reference": "PRIYANT1 / Zone E / E 01",
+      "detail": "Configured rack as 3 rows by 5 columns"
+    },
+    {
+      "id": "EVT-33daa715",
+      "at": "2026-11-19T12:40:12.252Z",
+      "actor": "Jordan Miller",
+      "action": "createLayoutZone",
+      "reference": "PRIYANT1/Zone%20E",
+      "detail": "Created warehouse zone"
+    },
+    {
+      "id": "EVT-a870b0a0",
+      "at": "2026-11-19T12:39:54.279Z",
+      "actor": "Jordan Miller",
+      "action": "editMapGroup",
+      "reference": "c",
+      "detail": "Removed c"
+    },
+    {
+      "id": "EVT-12ed2351",
+      "at": "2026-11-19T12:39:42.164Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/B/B%2001/R03-01",
+      "detail": "Removed column 2"
+    },
+    {
+      "id": "EVT-a094542c",
+      "at": "2026-11-19T12:38:21.173Z",
+      "actor": "Jordan Miller",
+      "action": "createLayoutZone",
+      "reference": "PRIYANT1/c",
+      "detail": "Created warehouse zone"
+    },
+    {
+      "id": "EVT-1d64be07",
+      "at": "2026-11-19T12:38:02.013Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R%2003/R2-01",
+      "detail": "Added 2 storage units to row 4"
+    },
+    {
+      "id": "EVT-835dacb4",
+      "at": "2026-11-19T12:23:03.313Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/C/R04/R04-01",
+      "detail": "Added 5 storage units to row 1"
+    },
+    {
+      "id": "EVT-66c86802",
+      "at": "2026-11-19T12:19:29.385Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R01/R01-01",
+      "detail": "Added 3 storage units to row 2"
+    },
+    {
+      "id": "EVT-0a341005",
+      "at": "2026-11-19T12:18:55.262Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Added 3 storage units to row 1"
+    },
+    {
+      "id": "EVT-758d86c9",
+      "at": "2026-11-19T12:18:41.690Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Removed row 1"
+    },
+    {
+      "id": "EVT-e75c5ff5",
+      "at": "2026-11-19T12:18:15.050Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Added 2 storage units to row 2"
+    },
+    {
+      "id": "EVT-fe4bcd2f",
+      "at": "2026-11-19T12:16:20.417Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Removed row 2"
+    },
+    {
+      "id": "EVT-92dae362",
+      "at": "2026-11-19T12:14:56.781Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Removed row 8"
+    },
+    {
+      "id": "EVT-c1e02c23",
+      "at": "2026-11-19T12:10:42.586Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Added 1 rows and 1 columns (11 storage units)"
+    },
+    {
+      "id": "EVT-28d6985b",
+      "at": "2026-11-19T12:10:33.942Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Removed row 7"
+    },
+    {
+      "id": "EVT-e4390d67",
+      "at": "2026-11-19T12:10:10.202Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Added 1 rows and 1 columns (10 storage units)"
+    },
+    {
+      "id": "EVT-7c2e7bc7",
+      "at": "2026-11-19T12:09:59.634Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Removed row 6"
+    },
+    {
+      "id": "EVT-0fc35dbc",
+      "at": "2026-11-19T12:09:47.833Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Added 1 rows and 0 columns (6 storage units)"
+    },
+    {
+      "id": "EVT-20db816d",
+      "at": "2026-11-19T12:09:30.238Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Removed row 4"
+    },
+    {
+      "id": "EVT-50eec1b5",
+      "at": "2026-11-19T12:09:26.371Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Removed row 5"
+    },
+    {
+      "id": "EVT-62ccdca7",
+      "at": "2026-11-19T12:09:20.219Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Removed column 7"
+    },
+    {
+      "id": "EVT-f090d29e",
+      "at": "2026-11-19T12:08:56.636Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R02/R02-01",
+      "detail": "Added 2 rows and 3 columns (23 storage units)"
+    },
+    {
+      "id": "EVT-68d0ccca",
+      "at": "2026-11-19T12:07:54.564Z",
+      "actor": "Jordan Miller",
+      "action": "editMapGroup",
+      "reference": "B / B 02",
+      "detail": "Removed B / B 02"
+    },
+    {
+      "id": "EVT-91002d8c",
+      "at": "2026-11-19T12:07:34.379Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R01/R01-01",
+      "detail": "Removed row 2"
+    },
+    {
+      "id": "EVT-8cf32d43",
+      "at": "2026-11-19T12:06:37.275Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/A/R01/R01-01",
+      "detail": "Added 1 row and 2 storage units"
+    },
+    {
+      "id": "EVT-a9d2fe0f",
+      "at": "2026-11-19T11:59:42.612Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/B/B%2001/R03-01",
+      "detail": "Restored unit R1C4"
+    },
+    {
+      "id": "EVT-3c97762e",
+      "at": "2026-11-19T11:59:28.940Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/B/B%2001/R03-01",
+      "detail": "Restored unit R2C2"
+    },
+    {
+      "id": "EVT-405f109d",
+      "at": "2026-11-19T11:59:28.164Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/B/B%2001/R03-01",
+      "detail": "Restored unit R2C3"
+    },
+    {
+      "id": "EVT-2e5f3bfb",
+      "at": "2026-11-19T11:59:27.188Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/B/B%2001/R03-01",
+      "detail": "Restored unit R2C4"
+    },
+    {
+      "id": "EVT-2276b588",
+      "at": "2026-11-19T11:59:23.631Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/B/B%2001/R03-01",
+      "detail": "Restored unit R3C5"
+    },
+    {
+      "id": "EVT-c4bb149e",
+      "at": "2026-11-19T11:59:21.894Z",
+      "actor": "Jordan Miller",
+      "action": "deleteMaster",
+      "reference": "PRIYANT1/B/B%2001/R03-01/R3C5",
+      "detail": "Deleted location: PRIYANT1/B/B%2001/R03-01/R3C5"
+    },
+    {
+      "id": "EVT-44fe5d89",
+      "at": "2026-11-19T11:58:00.741Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/B/B%2001/R03-01",
+      "detail": "Restored unit R2C1"
+    },
+    {
+      "id": "EVT-db32b429",
+      "at": "2026-11-19T11:57:59.857Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/B/B%2001/R03-01",
+      "detail": "Restored unit R1C1"
+    },
+    {
+      "id": "EVT-6c992df3",
+      "at": "2026-11-19T11:57:52.772Z",
+      "actor": "Jordan Miller",
+      "action": "configureLayoutSection",
+      "reference": "PRIYANT1/B/B%2001/R03-01",
+      "detail": "Added 1 row and 5 storage units"
+    },
+    {
+      "id": "EVT-20482b20",
+      "at": "2026-11-19T11:37:42.185Z",
+      "actor": "Jordan Miller",
+      "action": "configureRack",
+      "reference": "PRIYANT1 / B / B 02",
+      "detail": "Configured rack as 2 rows by 3 columns"
+    },
+    {
+      "id": "EVT-0ad9fafd",
+      "at": "2026-11-19T11:36:28.155Z",
+      "actor": "Jordan Miller",
+      "action": "editMapGroup",
+      "reference": "A / B 01",
+      "detail": "Removed A / B 01"
+    },
+    {
+      "id": "EVT-64b925ce",
+      "at": "2026-11-19T11:35:49.750Z",
+      "actor": "Jordan Miller",
+      "action": "configureRack",
+      "reference": "PRIYANT1 / A / B 01",
+      "detail": "Configured rack as 2 rows by 3 columns"
+    },
+    {
+      "id": "EVT-a9031dd3",
+      "at": "2026-11-19T11:35:31.030Z",
+      "actor": "Jordan Miller",
+      "action": "editMapGroup",
+      "reference": "B / B",
+      "detail": "Renamed B / B to B 01"
+    },
+    {
+      "id": "EVT-2ec62b7a",
+      "at": "2026-11-19T11:35:15.339Z",
+      "actor": "Jordan Miller",
+      "action": "editMapGroup",
+      "reference": "B / R03",
+      "detail": "Renamed B / R03 to B"
+    },
+    {
+      "id": "EVT-23c44840",
+      "at": "2026-11-19T11:24:05.635Z",
+      "actor": "Jordan Miller",
+      "action": "setLayoutRowCapacity",
+      "reference": "PRIYANT1/A/R%2003/R2-01/R3",
+      "detail": "Updated row capacity"
+    },
+    {
+      "id": "EVT-41414a23",
+      "at": "2026-11-19T11:23:58.871Z",
+      "actor": "Jordan Miller",
+      "action": "setLayoutRowCapacity",
+      "reference": "PRIYANT1/A/R%2003/R2-01/R2",
+      "detail": "Updated row capacity"
+    },
+    {
+      "id": "EVT-2459711d",
+      "at": "2026-11-19T11:23:51.787Z",
+      "actor": "Jordan Miller",
+      "action": "setLayoutRowCapacity",
+      "reference": "PRIYANT1/A/R%2003/R2-01/R1",
+      "detail": "Updated row capacity"
+    },
+    {
+      "id": "EVT-971ee43f",
+      "at": "2026-11-19T11:19:44.442Z",
+      "actor": "Jordan Miller",
+      "action": "editMapGroup",
+      "reference": "A / R2",
+      "detail": "Renamed A / R2 to R 03"
+    },
+    {
+      "id": "EVT-5bf5b30e",
+      "at": "2026-11-19T11:18:41.956Z",
+      "actor": "Jordan Miller",
+      "action": "configureRack",
+      "reference": "PRIYANT1 / A / R2",
+      "detail": "Configured rack as 3 rows by 2 columns"
+    },
+    {
+      "id": "EVT-2106692a",
+      "at": "2026-11-19T11:00:15.692Z",
+      "actor": "Jordan Miller",
+      "action": "saveWarehouseLayout",
+      "reference": "PRIYANT3",
+      "detail": "Saved positions and sizes for 2 layout blocks"
+    },
+    {
+      "id": "EVT-678fb8a6",
+      "at": "2026-11-19T10:57:00.954Z",
+      "actor": "Jordan Miller",
+      "action": "saveWarehouseLayout",
+      "reference": "PRIYANT1",
+      "detail": "Saved positions and sizes for 2 layout blocks"
+    },
+    {
+      "id": "EVT-224ac92e",
+      "at": "2026-11-19T10:50:07.818Z",
+      "actor": "Jordan Miller",
+      "action": "configureRack",
+      "reference": "PRIYANT4 / Tambaram / R02",
+      "detail": "Configured rack as 5 rows by 2 columns"
+    },
+    {
+      "id": "EVT-76251b05",
+      "at": "2026-11-19T10:50:01.511Z",
+      "actor": "Jordan Miller",
+      "action": "configureRack",
+      "reference": "PRIYANT4 / Guindy / R05",
+      "detail": "Configured rack as 2 rows by 5 columns"
+    },
+    {
+      "id": "EVT-da5a4d8b",
+      "at": "2026-11-19T10:48:41.364Z",
+      "actor": "Jordan Miller",
+      "action": "configureRack",
+      "reference": "PRIYANT4 / Chennai / R01",
+      "detail": "Configured rack as 4 rows by 3 columns"
+    },
+    {
+      "id": "EVT-3b874da1",
+      "at": "2026-11-19T09:49:07.601Z",
+      "actor": "Jordan Miller",
+      "action": "editMapGroup",
+      "reference": "Nashik",
+      "detail": "Renamed Nashik to D"
+    },
+    {
+      "id": "EVT-a85bb56c",
+      "at": "2026-11-19T09:48:58.580Z",
+      "actor": "Jordan Miller",
+      "action": "editMapGroup",
+      "reference": "Thane",
+      "detail": "Renamed Thane to C"
+    },
+    {
+      "id": "EVT-4e38769b",
+      "at": "2026-11-19T09:48:42.559Z",
+      "actor": "Jordan Miller",
+      "action": "editMapGroup",
+      "reference": "Pune",
+      "detail": "Renamed Pune to B"
+    },
+    {
+      "id": "EVT-2e93c7d5",
+      "at": "2026-11-19T09:48:28.588Z",
+      "actor": "Jordan Miller",
+      "action": "editMapGroup",
+      "reference": "Mumbai",
+      "detail": "Renamed Mumbai to A"
+    },
+    {
+      "id": "EVT-7630ddf7",
+      "at": "2026-11-19T09:06:11.548Z",
+      "actor": "Jordan Miller",
+      "action": "delivery",
+      "reference": "ORD-4a2c0d9b",
+      "detail": "Delivery exception"
+    },
+    {
+      "id": "EVT-b0893171",
+      "at": "2026-11-19T09:05:47.444Z",
+      "actor": "Jordan Miller",
+      "action": "delivery",
+      "reference": "ORD-4a2c0d9b",
+      "detail": "Delivery exception"
+    },
+    {
+      "id": "EVT-4ae4241e",
+      "at": "2026-11-19T09:05:28.605Z",
+      "actor": "Jordan Miller",
+      "action": "delivery",
+      "reference": "ORD-4a2c0d9b",
+      "detail": "Delivered"
+    },
+    {
+      "id": "EVT-8a6462e6",
+      "at": "2026-11-19T08:58:53.486Z",
+      "actor": "Jordan Miller",
+      "action": "purchaseOrder",
+      "reference": "123",
+      "detail": "Purchase order 123 sent to receiving"
+    },
+    {
+      "id": "EVT-32dc2c01",
+      "at": "2026-11-19T08:58:48.988Z",
+      "actor": "Jordan Miller",
+      "action": "purchaseOrder",
+      "reference": "123",
+      "detail": "Purchase order 123 created"
+    },
+    {
+      "id": "EVT-74ee4af3",
+      "at": "2026-11-19T08:06:02.552Z",
+      "actor": "Jordan Miller",
+      "action": "assign",
+      "reference": "ORD-c357d7b7",
+      "detail": "Assigned to Alex Chen"
+    },
+    {
+      "id": "EVT-e8b33cf6",
+      "at": "2026-11-19T08:05:03.234Z",
+      "actor": "Jordan Miller",
+      "action": "putaway",
+      "reference": "LOT-35dced13",
+      "detail": "143 units moved from RECEIVING to P1-MUM-02 by Jordan Miller"
+    },
+    {
+      "id": "EVT-141c7460",
+      "at": "2026-11-19T08:02:42.429Z",
+      "actor": "Jordan Miller",
+      "action": "order",
+      "reference": "ORD-c357d7b7",
+      "detail": "Reserved 1 units using earliest expiry first"
+    },
+    {
+      "id": "EVT-7e15971d",
+      "at": "2026-11-19T07:51:23.166Z",
+      "actor": "Morgan Lee",
+      "action": "updateMaster",
+      "reference": "143",
+      "detail": "Updated Location"
+    },
+    {
+      "id": "EVT-a0a24f2f",
+      "at": "2026-11-19T07:50:54.909Z",
+      "actor": "Morgan Lee",
+      "action": "updateMaster",
+      "reference": "P1-THN-03",
+      "detail": "Updated Location"
+    },
+    {
+      "id": "EVT-5c7d18ce",
+      "at": "2026-11-19T07:50:41.160Z",
+      "actor": "Morgan Lee",
+      "action": "master",
+      "reference": "143",
+      "detail": "Created Location: Nashik"
+    },
+    {
+      "id": "EVT-2d0c07ca",
+      "at": "2026-11-19T07:45:27.357Z",
+      "actor": "Morgan Lee",
+      "action": "receiveScan",
+      "reference": "RCVSESSION-35e863b7",
+      "detail": "Receiving scan session confirmed by Morgan Lee; additional reason: Good"
+    },
+    {
+      "id": "EVT-31036e4e",
+      "at": "2026-11-19T07:45:27.357Z",
+      "actor": "Morgan Lee",
+      "action": "receive",
+      "reference": "RCV-901e3a18",
+      "detail": "GRN-6a3040d3: accepted 143; damaged 0; missing 0; quality Passed. Good"
+    },
+    {
+      "id": "EVT-eb6ca0b9",
+      "at": "2026-11-19T07:45:16.146Z",
+      "actor": "Morgan Lee",
+      "action": "receiveScan",
+      "reference": "RCVSESSION-35e863b7",
+      "detail": "Receiving scan session verified by Morgan Lee"
+    },
+    {
+      "id": "EVT-ec031bfa",
+      "at": "2026-11-19T07:44:52.390Z",
+      "actor": "Jordan Miller",
+      "action": "receiveScan",
+      "reference": "RCVSESSION-35e863b7",
+      "detail": "Scanned PRD-002 × 143 by Jordan Miller"
+    },
+    {
+      "id": "EVT-e64e069e",
+      "at": "2026-11-19T07:43:10.406Z",
+      "actor": "Jordan Miller",
+      "action": "receiveScan",
+      "reference": "RCVSESSION-a12d4780",
+      "detail": "Receiving scan session started"
+    },
+    {
+      "id": "EVT-9dc087db",
+      "at": "2026-11-19T07:39:46.928Z",
+      "actor": "Jordan Miller",
+      "action": "receiveScan",
+      "reference": "RCVSESSION-8536c415",
+      "detail": "Receiving scan session started"
+    },
+    {
+      "id": "EVT-09aa4f79",
+      "at": "2026-11-19T07:36:59.083Z",
+      "actor": "Jordan Miller",
+      "action": "order",
+      "reference": "ORD-df922589",
+      "detail": "Reserved 1 units using earliest expiry first"
+    },
+    {
+      "id": "EVT-e1aa4ff2",
+      "at": "2026-11-19T07:27:12.550Z",
+      "actor": "Jordan Miller",
+      "action": "putaway",
+      "reference": "LOT-f9c076c7",
+      "detail": "2 units moved from RECEIVING to P1-PUN-04 by Jordan Miller"
+    },
+    {
+      "id": "EVT-cf4b6b7b",
+      "at": "2026-11-19T07:26:37.419Z",
+      "actor": "Jordan Miller",
+      "action": "putaway",
+      "reference": "LOT-f9c076c7",
+      "detail": "48 units moved from RECEIVING to P1-MUM-01 by Jordan Miller"
+    },
+    {
+      "id": "EVT-28cb6de3",
+      "at": "2026-11-19T07:25:29.219Z",
+      "actor": "Jordan Miller",
+      "action": "receive",
+      "reference": "RCV-77e1f918",
+      "detail": "GRN-ae0ef2ff: accepted 50; damaged 0; missing 50; quality Passed. Nan"
+    },
+    {
+      "id": "EVT-3e0c6627",
+      "at": "2026-11-19T07:25:29.201Z",
+      "actor": "Jordan Miller",
+      "action": "receive",
+      "reference": "RCV-a52fa964",
+      "detail": "GRN-3bb670b7: accepted 50; damaged 0; missing 0; quality Passed. Nan"
+    },
+    {
+      "id": "EVT-a77eb369",
+      "at": "2026-11-19T07:22:17.056Z",
+      "actor": "Jordan Miller",
+      "action": "receiveScan",
+      "reference": "RCVSESSION-35e863b7",
+      "detail": "Receiving scan session started"
+    },
+    {
+      "id": "EVT-c547ba17",
+      "at": "2026-11-19T07:17:43.577Z",
+      "actor": "Jordan Miller",
+      "action": "delivery",
+      "reference": "ORD-4a2c0d9b",
+      "detail": "In transit"
+    },
+    {
+      "id": "EVT-2b20f61f",
+      "at": "2026-11-19T07:17:31.913Z",
+      "actor": "Jordan Miller",
+      "action": "dispatch",
+      "reference": "ORD-4a2c0d9b",
+      "detail": "Dispatched 40 with Courier, tracking abc; physical stock deducted once"
+    },
+    {
+      "id": "EVT-8e453e6a",
+      "at": "2026-11-19T07:17:07.230Z",
+      "actor": "Jordan Miller",
+      "action": "pack",
+      "reference": "ORD-4a2c0d9b",
+      "detail": "40 packed by Jordan Miller; 10 kg; 100; Plastic bag"
+    },
+    {
+      "id": "EVT-10c34a66",
+      "at": "2026-11-19T07:16:32.122Z",
+      "actor": "Jordan Miller",
+      "action": "pick",
+      "reference": "ORD-4a2c0d9b",
+      "detail": "Picked 40/40 of PRD-002 by Jordan Miller; 0 released from reservation. Nan"
+    },
+    {
+      "id": "EVT-33fd8ee6",
+      "at": "2026-11-19T07:15:39.476Z",
+      "actor": "Jordan Miller",
+      "action": "assign",
+      "reference": "ORD-4a2c0d9b",
+      "detail": "Assigned to Alex Chen"
+    },
+    {
+      "id": "EVT-2fcfb091",
+      "at": "2026-11-19T07:15:12.251Z",
+      "actor": "Jordan Miller",
+      "action": "order",
+      "reference": "ORD-4a2c0d9b",
+      "detail": "Reserved 40 units using earliest expiry first"
+    },
+    {
+      "id": "EVT-85d34001",
+      "at": "2026-11-19T07:14:36.967Z",
+      "actor": "Jordan Miller",
+      "action": "cancel",
+      "reference": "ORD-d33c5d28",
+      "detail": "n"
+    },
+    {
+      "id": "EVT-a3813b0c",
+      "at": "2026-11-19T07:14:26.036Z",
+      "actor": "Jordan Miller",
+      "action": "order",
+      "reference": "ORD-d33c5d28",
+      "detail": "Reserved 1 units using earliest expiry first"
+    }
+  ],
+  "syncs": [],
+  "purchaseOrders": [
+    {
+      "id": "PO-2026-1101",
+      "supplier": "SUP-01",
+      "product": "PRD-001",
+      "qty": 120,
+      "status": "Partially received",
+      "receivedQty": 50,
+      "createdAt": "2026-11-18T08:15:00.000Z",
+      "sentAt": "2026-11-18T09:00:00.000Z"
+    },
+    {
+      "id": "PO-2026-1102",
+      "supplier": "SUP-02",
+      "product": "PRD-002",
+      "qty": 160,
+      "status": "Sent",
+      "receivedQty": 0,
+      "createdAt": "2026-11-20T10:20:00.000Z",
+      "sentAt": "2026-11-20T11:00:00.000Z"
+    },
+    {
+      "id": "PO-2026-1103",
+      "supplier": "SUP-03",
+      "product": "PRD-008",
+      "qty": 80,
+      "status": "Received",
+      "receivedQty": 80,
+      "createdAt": "2026-11-12T07:40:00.000Z",
+      "sentAt": "2026-11-12T08:10:00.000Z",
+      "closedAt": "2026-11-22T15:20:00.000Z"
+    },
+    {
+      "id": "PO-2026-1104",
+      "supplier": "SUP-05",
+      "product": "PRD-006",
+      "qty": 100,
+      "status": "Sent",
+      "receivedQty": 0,
+      "createdAt": "2026-11-21T12:00:00.000Z",
+      "sentAt": "2026-11-21T12:30:00.000Z"
+    },
+    {
+      "id": "PO-2026-1125",
+      "supplier": "SUP-05",
+      "product": "PRD-006",
+      "qty": 108,
+      "lines": [
+        {
+          "product": "PRD-006",
+          "qty": 60,
+          "receivedQty": 60
+        },
+        {
+          "product": "PRD-009",
+          "qty": 48,
+          "receivedQty": 44
+        }
+      ],
+      "warehouse": "PRIYANT3",
+      "invoiceReference": "INV-BHE-1125",
+      "invoiceAmount": 122400,
+      "invoiceTax": 22032,
+      "status": "Partially received",
+      "receivedQty": 104,
+      "createdAt": "2026-11-22T08:15:00.000Z",
+      "sentAt": "2026-11-22T09:00:00.000Z"
+    },
+    {
+      "id": "PO-20261202-006",
+      "supplier": "SUP-03",
+      "product": "PRD-002",
+      "qty": 10,
+      "lines": [
+        {
+          "product": "PRD-002",
+          "qty": 1,
+          "receivedQty": 0
+        },
+        {
+          "product": "PRD-003",
+          "qty": 1,
+          "receivedQty": 0
+        },
+        {
+          "product": "PRD-010",
+          "qty": 1,
+          "receivedQty": 0
+        },
+        {
+          "product": "PRD-006",
+          "qty": 1,
+          "receivedQty": 0
+        },
+        {
+          "product": "PRD-004",
+          "qty": 1,
+          "receivedQty": 0
+        },
+        {
+          "product": "PRD-005",
+          "qty": 1,
+          "receivedQty": 0
+        },
+        {
+          "product": "PRD-007",
+          "qty": 1,
+          "receivedQty": 0
+        },
+        {
+          "product": "PRD-009",
+          "qty": 1,
+          "receivedQty": 0
+        },
+        {
+          "product": "PRD-001",
+          "qty": 1,
+          "receivedQty": 0
+        },
+        {
+          "product": "PRD-008",
+          "qty": 1,
+          "receivedQty": 0
+        }
+      ],
+      "warehouse": "PRIYANT1",
+      "status": "Draft",
+      "receivedQty": 0,
+      "createdAt": "2026-12-02T07:37:31.719Z"
+    }
+  ],
+  "storeStock": [],
+  "stores": [
+    {
+      "id": "STORE-01",
+      "name": "Northstar Mumbai Central"
+    },
+    {
+      "id": "STORE-02",
+      "name": "Northstar Delhi Saket"
+    },
+    {
+      "id": "STORE-03",
+      "name": "Northstar Bengaluru Indiranagar"
+    },
+    {
+      "id": "STORE-04",
+      "name": "Northstar Chennai T Nagar"
+    },
+    {
+      "id": "STORE-05",
+      "name": "Northstar Kolkata Salt Lake"
+    }
+  ],
+  "transfers": [
+    {
+      "id": "TRF-2026-0041",
+      "source": "PRIYANT1",
+      "destination": "PRIYANT2",
+      "lines": [
+        {
+          "product": "PRD-003",
+          "qty": 24
+        }
+      ],
+      "status": "Received",
+      "requestedBy": "operator",
+      "requestedAt": "2026-11-20T09:00:00.000Z",
+      "approvedBy": "supervisor",
+      "approvedAt": "2026-11-20T10:00:00.000Z",
+      "dispatchedBy": "operator",
+      "dispatchedAt": "2026-11-21T06:30:00.000Z",
+      "receivedBy": "operator",
+      "receivedAt": "2026-11-21T15:10:00.000Z",
+      "sourceType": "Warehouse",
+      "destinationType": "Warehouse",
+      "sourceWarehouse": "PRIYANT1",
+      "destinationWarehouse": "PRIYANT2"
+    },
+    {
+      "id": "TRF-2026-0042",
+      "source": "PRIYANT4",
+      "destination": "PRIYANT5",
+      "lines": [
+        {
+          "product": "PRD-010",
+          "qty": 30
+        }
+      ],
+      "status": "Requested",
+      "requestedBy": "supervisor",
+      "requestedAt": "2026-11-25T07:45:00.000Z",
+      "dispatchedAt": "",
+      "receivedAt": "",
+      "sourceType": "Warehouse",
+      "destinationType": "Warehouse",
+      "sourceWarehouse": "PRIYANT4",
+      "destinationWarehouse": "PRIYANT5"
+    }
+  ],
+  "receivingSessions": [
+    {
+      "id": "RCV-SESSION-2026-1118",
+      "supplier": "SUP-03",
+      "warehouse": "PRIYANT4",
+      "receivingLocation": "RECEIVING",
+      "expected": [
+        {
+          "product": "PRD-008",
+          "qty": 80
+        }
+      ],
+      "scanned": [
+        {
+          "product": "PRD-008",
+          "qty": 80
+        }
+      ],
+      "confirmed": true,
+      "step": "Confirm",
+      "scannedBy": "operator",
+      "scannedAt": "2026-11-18T08:20:00.000Z",
+      "verifiedBy": "supervisor",
+      "verifiedAt": "2026-11-18T09:10:00.000Z",
+      "confirmedBy": "admin",
+      "confirmedAt": "2026-11-18T09:20:00.000Z"
+    },
+    {
+      "id": "RCV-SESSION-2026-1124",
+      "supplier": "SUP-02",
+      "warehouse": "PRIYANT1",
+      "receivingLocation": "RECEIVING",
+      "expected": [
+        {
+          "product": "PRD-002",
+          "qty": 160
+        }
+      ],
+      "scanned": [
+        {
+          "product": "PRD-002",
+          "qty": 160
+        }
+      ],
+      "confirmed": true,
+      "step": "Confirm",
+      "scannedBy": "operator",
+      "scannedAt": "2026-11-24T10:00:00.000Z",
+      "verifiedBy": "supervisor",
+      "verifiedAt": "2026-11-24T10:30:00.000Z",
+      "confirmedBy": "admin",
+      "confirmedAt": "2026-11-24T10:40:00.000Z"
+    },
+    {
+      "id": "RCV-SESSION-2026-1125",
+      "supplier": "SUP-05",
+      "warehouse": "PRIYANT5",
+      "receivingLocation": "RECEIVING",
+      "expected": [
+        {
+          "product": "PRD-006",
+          "qty": 60
+        }
+      ],
+      "scanned": [],
+      "confirmed": false,
+      "step": "Scan",
+      "scannedBy": "operator",
+      "scannedAt": "2026-11-25T07:30:00.000Z"
+    },
+    {
+      "id": "RCV-SESSION-PRIYANT3-1125",
+      "supplier": "SUP-05",
+      "warehouse": "PRIYANT3",
+      "receivingLocation": "RECEIVING",
+      "expected": [
+        {
+          "product": "PRD-009",
+          "qty": 48
+        }
+      ],
+      "scanned": [
+        {
+          "product": "PRD-009",
+          "qty": 44
+        }
+      ],
+      "confirmed": false,
+      "step": "Inspect",
+      "scannedBy": "operator",
+      "scannedAt": "2026-11-25T07:30:00.000Z"
+    }
+  ],
+  "connectors": [
+    {
+      "system": "ERP",
+      "owner": "ERP owns products, suppliers, purchase and sales orders; WMS owns warehouse stock",
+      "direction": "Inbound masters / orders; outbound stock movements",
+      "frequency": "Manual import and export",
+      "enabled": false
+    },
+    {
+      "system": "POS",
+      "owner": "POS owns store sales; WMS owns warehouse fulfillment and return inspection",
+      "direction": "Inbound sales and customer returns; store stock updates",
+      "frequency": "Manual import and export",
+      "enabled": false
+    },
+    {
+      "system": "ESL",
+      "owner": "ERP owns prices and promotions; WMS supplies shelf stock",
+      "direction": "Outbound price, promotion and shelf stock feed",
+      "frequency": "Manual export",
+      "enabled": false
+    }
+  ],
+  "rackGrids": [
+    {
+      "warehouse": "PRIYANT4",
+      "zone": "Chennai",
+      "rack": "R01",
+      "rows": 4,
+      "columns": 3,
+      "capacity": 150
+    },
+    {
+      "warehouse": "PRIYANT4",
+      "zone": "Guindy",
+      "rack": "R05",
+      "rows": 2,
+      "columns": 5,
+      "capacity": 130
+    },
+    {
+      "warehouse": "PRIYANT4",
+      "zone": "Tambaram",
+      "rack": "R02",
+      "rows": 5,
+      "columns": 2,
+      "capacity": 200
+    }
+  ],
+  "layoutBlocks": [
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "A",
+      "x": 30,
+      "y": 21,
+      "width": 388,
+      "height": 342
+    },
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "A",
+      "rack": "R02",
+      "x": 12,
+      "y": 132,
+      "width": 376,
+      "height": 170
+    },
+    {
+      "warehouse": "PRIYANT3",
+      "zone": "Electronic City",
+      "x": 839,
+      "y": 439,
+      "width": 405,
+      "height": 231
+    },
+    {
+      "warehouse": "PRIYANT3",
+      "zone": "Bengaluru",
+      "x": 854,
+      "y": 22,
+      "width": 390,
+      "height": 328
+    },
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "E",
+      "x": 24,
+      "y": 684,
+      "width": 390,
+      "height": 166
+    }
+  ],
+  "layoutSections": [
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "A",
+      "rack": "R01",
+      "section": "R01-01",
+      "rows": 2,
+      "columns": 3,
+      "rowNumbers": [
+        1,
+        2
+      ],
+      "removedRows": [],
+      "removedColumns": []
+    },
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "B",
+      "rack": "B 01",
+      "section": "R03-01",
+      "rows": 3,
+      "columns": 5,
+      "removedRows": [
+        3
+      ],
+      "removedColumns": [
+        2
+      ]
+    },
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "C",
+      "rack": "R04",
+      "section": "R04-01",
+      "rows": 5,
+      "columns": 5,
+      "removedRows": [
+        1
+      ],
+      "removedColumns": [],
+      "rowNumbers": [
+        5
+      ],
+      "rowNames": {}
+    },
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "A",
+      "rack": "R 03",
+      "section": "R2-01",
+      "rows": 4,
+      "columns": 2,
+      "removedRows": [
+        4,
+        3,
+        2
+      ],
+      "removedColumns": [],
+      "rowNumbers": [
+        1
+      ],
+      "rowNames": {}
+    },
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "A",
+      "rack": "R02",
+      "section": "R02-01",
+      "rows": 8,
+      "columns": 9,
+      "removedRows": [
+        5,
+        4,
+        6,
+        7,
+        8
+      ],
+      "removedColumns": [
+        7,
+        6,
+        8,
+        9
+      ],
+      "rowNumbers": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "warehouse": "PRIYANT1",
+      "zone": "E",
+      "rack": "E 01",
+      "section": "E 01-01",
+      "rows": 2,
+      "columns": 3,
+      "removedRows": [
+        2
+      ],
+      "removedColumns": []
+    }
+  ],
+  "sampleProducts": [
+    {
+      "id": "SAMPLE-APPLE",
+      "name": "Apple",
+      "category": "Fruits",
+      "barcode": "6786786787",
+      "unit": "kg",
+      "productType": "Perishable",
+      "expiryTracking": true,
+      "serialTracking": false,
+      "sample": true,
+      "brand": ""
+    },
+    {
+      "id": "SAMPLE-BANANA",
+      "name": "Banana",
+      "category": "Fruits",
+      "barcode": "500980000098",
+      "unit": "kg",
+      "productType": "Perishable",
+      "expiryTracking": true,
+      "serialTracking": false,
+      "sample": true,
+      "brand": ""
+    },
+    {
+      "id": "SAMPLE-MILK",
+      "name": "Amul Milk",
+      "category": "Dairy",
+      "barcode": "564859789979",
+      "unit": "packet",
+      "productType": "Perishable",
+      "expiryTracking": true,
+      "serialTracking": false,
+      "sample": true,
+      "brand": ""
+    },
+    {
+      "id": "SAMPLE-BISCUITS",
+      "name": "Biscuits",
+      "category": "Snacks",
+      "barcode": "123123123456",
+      "unit": "pack",
+      "productType": "Non-perishable",
+      "expiryTracking": false,
+      "serialTracking": false,
+      "sample": true,
+      "brand": ""
+    },
+    {
+      "id": "SAMPLE-RICE",
+      "name": "Rice",
+      "category": "Grocery",
+      "barcode": "6890456890",
+      "unit": "kg",
+      "productType": "Non-perishable",
+      "expiryTracking": false,
+      "serialTracking": false,
+      "sample": true,
+      "brand": ""
+    }
+  ],
+  "settings": {
+    "receivingDefaultShelfLifeDays": 365,
+    "dataProfile": "northstar-operations-2026-11-v2"
+  },
+  "eslDevices": [
+    {
+      "id": "ESL-001",
+      "name": "Mumbai Pick Face 01",
+      "serial": "ESL-MUM-0001",
+      "status": "Unassigned",
+      "battery": 92,
+      "warehouse": "PRIYANT1",
+      "lastSyncAt": "2026-11-26T10:58:34.163Z"
+    },
+    {
+      "id": "ESL-002",
+      "name": "Delhi Pick Face 01",
+      "serial": "ESL-DEL-0001",
+      "status": "Low battery",
+      "battery": 24,
+      "warehouse": "PRIYANT2",
+      "location": "P2-DEL-01",
+      "product": "PRD-003",
+      "lastSyncAt": "2026-11-26T04:55:00.000Z"
+    },
+    {
+      "id": "ESL-SAMPLE-001",
+      "name": "Original ESL Sample",
+      "serial": "ESL-SAMPLE-0001",
+      "status": "Online",
+      "battery": 100,
+      "warehouse": "PRIYANT1",
+      "location": "P1-MUM-02",
+      "product": "PRD-002",
+      "lastSyncAt": "2026-11-26T05:30:00.000Z"
+    },
+    {
+      "id": "ESL-F1132CE1",
+      "name": "Linen Throw Blanket label",
+      "serial": "ESL-HW-F1132CE1",
+      "battery": 100,
+      "warehouse": "PRIYANT2",
+      "location": "P2-NCR-02",
+      "product": "PRD-004",
+      "status": "Online",
+      "lastSyncAt": "2026-11-26T10:52:57.992Z"
+    },
+    {
+      "id": "ESL-E450AE0C",
+      "name": "Masala Spice Box label",
+      "serial": "ESL-HW-E450AE0C",
+      "battery": 100,
+      "warehouse": "PRIYANT3",
+      "location": "P3-BLR-01",
+      "product": "PRD-005",
+      "status": "Online",
+      "lastSyncAt": "2026-11-26T10:52:57.992Z"
+    },
+    {
+      "id": "ESL-807A6509",
+      "name": "Handloom Cotton Bedsheet label",
+      "serial": "ESL-HW-807A6509",
+      "battery": 100,
+      "warehouse": "PRIYANT3",
+      "location": "P3-ELE-02",
+      "product": "PRD-006",
+      "status": "Online",
+      "lastSyncAt": "2026-11-26T10:52:57.992Z"
+    },
+    {
+      "id": "ESL-72A38258",
+      "name": "Stainless Steel Bottle label",
+      "serial": "ESL-HW-72A38258",
+      "battery": 100,
+      "warehouse": "PRIYANT4",
+      "location": "P4-CHE-01",
+      "product": "PRD-007",
+      "status": "Online",
+      "lastSyncAt": "2026-11-26T10:52:57.992Z"
+    },
+    {
+      "id": "ESL-63339D0F",
+      "name": "Yoga Mat label",
+      "serial": "ESL-HW-63339D0F",
+      "battery": 100,
+      "warehouse": "PRIYANT4",
+      "location": "P4-GUI-02",
+      "product": "PRD-008",
+      "status": "Online",
+      "lastSyncAt": "2026-11-26T10:52:57.992Z"
+    },
+    {
+      "id": "ESL-1980CE47",
+      "name": "Terracotta Planter label",
+      "serial": "ESL-HW-1980CE47",
+      "battery": 100,
+      "warehouse": "PRIYANT5",
+      "location": "P5-KOL-01",
+      "product": "PRD-009",
+      "status": "Online",
+      "lastSyncAt": "2026-11-26T10:52:57.992Z"
+    },
+    {
+      "id": "ESL-7EAEDC02",
+      "name": "Foldable Raincoat label",
+      "serial": "ESL-HW-7EAEDC02",
+      "battery": 100,
+      "warehouse": "PRIYANT5",
+      "location": "P5-SAL-02",
+      "product": "PRD-010",
+      "status": "Online",
+      "lastSyncAt": "2026-11-26T10:52:57.992Z"
+    },
+    {
+      "id": "ESL-64C7EFE1",
+      "name": "Wireless Headphones label",
+      "serial": "ESL-HW-64C7EFE1",
+      "battery": 100,
+      "warehouse": "PRIYANT1",
+      "location": "P1-PUN-04",
+      "product": "PRD-001",
+      "status": "Online",
+      "lastSyncAt": "2026-11-26T10:52:57.992Z"
+    },
+    {
+      "id": "ESL-BC808494",
+      "name": "Foldable Raincoat label",
+      "serial": "ESL-HW-BC808494",
+      "battery": 100,
+      "warehouse": "PRIYANT5",
+      "location": "P5-KOL-04",
+      "product": "PRD-010",
+      "status": "Online",
+      "lastSyncAt": "2026-11-26T10:52:57.992Z"
+    },
+    {
+      "id": "ESL-1CB2D126",
+      "name": "Ceramic Pour-Over Set label",
+      "serial": "ESL-HW-1CB2D126",
+      "battery": 100,
+      "warehouse": "PRIYANT1",
+      "location": "RECEIVING",
+      "product": "PRD-002",
+      "status": "Online",
+      "lastSyncAt": "2026-11-26T10:52:57.992Z"
+    },
+    {
+      "id": "ESL-6B25716E",
+      "name": "Everyday Backpack label",
+      "serial": "ESL-HW-6B25716E",
+      "battery": 100,
+      "warehouse": "PRIYANT2",
+      "location": "RECEIVING",
+      "product": "PRD-003",
+      "status": "Online",
+      "lastSyncAt": "2026-11-26T10:52:57.992Z"
+    },
+    {
+      "id": "ESL-277E54FF",
+      "name": "Ceramic Pour-Over Set label",
+      "serial": "ESL-HW-277E54FF",
+      "battery": 100,
+      "warehouse": "PRIYANT1",
+      "location": "PRIYANT1/A/R2/R1C1",
+      "product": "PRD-002",
+      "status": "Online",
+      "lastSyncAt": "2026-11-26T10:52:57.992Z"
+    },
+    {
+      "id": "ESL-F1DC3A58",
+      "name": "Terracotta Planter label",
+      "serial": "ESL-HW-F1DC3A58",
+      "battery": 100,
+      "warehouse": "PRIYANT3",
+      "location": "RECEIVING",
+      "product": "PRD-009",
+      "status": "Online",
+      "lastSyncAt": "2026-11-26T10:52:57.992Z"
+    },
+    {
+      "id": "asdfasdew324324",
+      "name": "Test",
+      "serial": "Test",
+      "battery": 100,
+      "warehouse": "PRIYANT1",
+      "location": "P1-MUM-01",
+      "product": "PRD-001",
+      "status": "Online",
+      "lastSyncAt": "2026-11-26T11:07:54.833Z"
+    }
+  ],
+  "posTerminals": [
+    {
+      "id": "POS-001",
+      "name": "DataSpan Main Store · POS Terminal 01",
+      "serial": "POS-MUM-0001",
+      "status": "Online",
+      "warehouse": "PRIYANT1",
+      "store": "STORE-01",
+      "lastSyncAt": "2026-11-27T04:45:00.000Z"
+    }
+  ]
+}
